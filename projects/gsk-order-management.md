@@ -4,11 +4,11 @@
 
 ### Enterprise Order Orchestration Platform for GlaxoSmithKline
 
-[![Status](https://img.shields.io/badge/Status-In_Production-10B981?style=flat-square&logo=checkmarx&logoColor=white)]()
-[![Company](https://img.shields.io/badge/Sweya_AI_(Client:_GSK)-8B5CF6?style=flat-square)]()
-[![Role](https://img.shields.io/badge/Role-Sr._SE_→_Technical_Lead-EC4899?style=flat-square)]()
-[![Duration](https://img.shields.io/badge/Apr_2023–Jan_2025-F59E0B?style=flat-square)]()
-[![Pattern](https://img.shields.io/badge/Pattern-Event--Driven_Microservices-6366F1?style=flat-square)]()
+![Status](https://img.shields.io/badge/Status-In_Production-10B981?style=flat-square&logo=checkmarx&logoColor=white)
+![Company](https://img.shields.io/badge/Sweya_AI_(Client:_GSK)-8B5CF6?style=flat-square)
+![Role](https://img.shields.io/badge/Role-Sr._SE_→_Technical_Lead-EC4899?style=flat-square)
+![Duration](https://img.shields.io/badge/Apr_2023–Jan_2025-F59E0B?style=flat-square)
+![Pattern](https://img.shields.io/badge/Pattern-Event--Driven_Microservices-6366F1?style=flat-square)
 
 [← Back to Profile](../README.md) · [← All Projects](../README.md#-featured-projects)
 

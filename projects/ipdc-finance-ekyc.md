@@ -4,11 +4,11 @@
 
 ### AI-Powered Digital Customer Onboarding for Non-Bank Finance
 
-[![Status](https://img.shields.io/badge/Status-In_Production-10B981?style=flat-square&logo=checkmarx&logoColor=white)]()
-[![Company](https://img.shields.io/badge/LEADS_Corporation-6366F1?style=flat-square)]()
-[![Client](https://img.shields.io/badge/Client-IPDC_Finance_PLC-F59E0B?style=flat-square)]()
-[![Duration](https://img.shields.io/badge/Jan_2020–Oct_2021-F59E0B?style=flat-square)]()
-[![Speed](https://img.shields.io/badge/Onboarding-Days_→_5_Minutes-10B981?style=flat-square)]()
+![Status](https://img.shields.io/badge/Status-In_Production-10B981?style=flat-square&logo=checkmarx&logoColor=white)
+![Company](https://img.shields.io/badge/LEADS_Corporation-6366F1?style=flat-square)
+![Client](https://img.shields.io/badge/Client-IPDC_Finance_PLC-F59E0B?style=flat-square)
+![Duration](https://img.shields.io/badge/Jan_2020–Oct_2021-F59E0B?style=flat-square)
+![Speed](https://img.shields.io/badge/Onboarding-Days_→_5_Minutes-10B981?style=flat-square)
 
 [← Back to Profile](../README.md) · [← All Projects](../README.md#-featured-projects)
 

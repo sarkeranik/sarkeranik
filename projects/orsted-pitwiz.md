@@ -4,10 +4,10 @@
 
 ### Modernizing an internal Ørsted platform, one workflow at a time
 
-[![Status](https://img.shields.io/badge/Status-In_Production-10B981?style=flat-square&logo=checkmarx&logoColor=white)]()
-[![Company](https://img.shields.io/badge/Ørsted-1C69D4?style=flat-square)]()
-[![Role](https://img.shields.io/badge/Role-Sr._SE-6366F1?style=flat-square)]()
-[![Since](https://img.shields.io/badge/Since-Sep_2026-F59E0B?style=flat-square)]()
+![Status](https://img.shields.io/badge/Status-In_Production-10B981?style=flat-square&logo=checkmarx&logoColor=white)
+![Company](https://img.shields.io/badge/Ørsted-1C69D4?style=flat-square)
+![Role](https://img.shields.io/badge/Role-Sr._SE-6366F1?style=flat-square)
+![Since](https://img.shields.io/badge/Since-Sep_2026-F59E0B?style=flat-square)
 
 [← Back to Profile](../README.md) · [← All Projects](../README.md#-featured-projects)
 

@@ -4,11 +4,11 @@
 
 ### Next-Gen Digital Banking Infrastructure at LEADS Corporation
 
-[![Status](https://img.shields.io/badge/Status-In_Production-10B981?style=flat-square&logo=checkmarx&logoColor=white)]()
-[![Company](https://img.shields.io/badge/LEADS_Corporation-6366F1?style=flat-square)]()
-[![Duration](https://img.shields.io/badge/Jan_2020–Oct_2021-F59E0B?style=flat-square)]()
-[![Award](https://img.shields.io/badge/🏆_Award-Significant_Contributor_Sep_2021-F59E0B?style=flat-square)]()
-[![Impact](https://img.shields.io/badge/Impact-30–40%25_Performance_Gain-10B981?style=flat-square)]()
+![Status](https://img.shields.io/badge/Status-In_Production-10B981?style=flat-square&logo=checkmarx&logoColor=white)
+![Company](https://img.shields.io/badge/LEADS_Corporation-6366F1?style=flat-square)
+![Duration](https://img.shields.io/badge/Jan_2020–Oct_2021-F59E0B?style=flat-square)
+![Award](https://img.shields.io/badge/🏆_Award-Significant_Contributor_Sep_2021-F59E0B?style=flat-square)
+![Impact](https://img.shields.io/badge/Impact-30–40%25_Performance_Gain-10B981?style=flat-square)
 
 [← Back to Profile](../README.md) · [← All Projects](../README.md#-featured-projects)
 

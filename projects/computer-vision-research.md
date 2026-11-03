@@ -4,10 +4,10 @@
 
 ### Dynamic Recovering of Body Configurations by Combining Segmentation and Recognition
 
-[![Institution](https://img.shields.io/badge/AIUB-American_International_University_Bangladesh-6366F1?style=flat-square)]()
-[![Year](https://img.shields.io/badge/Year-2019–2020-F59E0B?style=flat-square)]()
-[![Domain](https://img.shields.io/badge/Domain-Human_Pose_Estimation-8B5CF6?style=flat-square)]()
-[![Type](https://img.shields.io/badge/Type-Research_Paper-EC4899?style=flat-square)]()
+![Institution](https://img.shields.io/badge/AIUB-American_International_University_Bangladesh-6366F1?style=flat-square)
+![Year](https://img.shields.io/badge/Year-2019–2020-F59E0B?style=flat-square)
+![Domain](https://img.shields.io/badge/Domain-Human_Pose_Estimation-8B5CF6?style=flat-square)
+![Type](https://img.shields.io/badge/Type-Research_Paper-EC4899?style=flat-square)
 
 [← Back to Profile](../README.md) · [← All Projects](../README.md#-featured-projects)
 

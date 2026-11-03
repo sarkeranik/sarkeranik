@@ -6,10 +6,10 @@
 
 [![Status](https://img.shields.io/badge/Status-In_Production-10B981?style=flat-square&logo=checkmarx&logoColor=white)](https://sweya.ai/products/mira)
 [![Live](https://img.shields.io/badge/Live-sweya.ai/mira-10B981?style=flat-square&logo=safari&logoColor=white)](https://sweya.ai/products/mira)
-[![Company](https://img.shields.io/badge/Sweya_AI-8B5CF6?style=flat-square)]()
-[![Role](https://img.shields.io/badge/Role-Technical_Lead-EC4899?style=flat-square)]()
-[![Duration](https://img.shields.io/badge/Jan–Jun_2025-F59E0B?style=flat-square)]()
-[![Impact](https://img.shields.io/badge/Impact-85%25_Overhead_Reduction-10B981?style=flat-square)]()
+![Company](https://img.shields.io/badge/Sweya_AI-8B5CF6?style=flat-square)
+![Role](https://img.shields.io/badge/Role-Technical_Lead-EC4899?style=flat-square)
+![Duration](https://img.shields.io/badge/Jan–Jun_2025-F59E0B?style=flat-square)
+![Impact](https://img.shields.io/badge/Impact-85%25_Overhead_Reduction-10B981?style=flat-square)
 
 [← Back to Profile](../README.md) · [← All Projects](../README.md#-featured-projects)
 

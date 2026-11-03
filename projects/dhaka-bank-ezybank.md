@@ -4,11 +4,11 @@
 
 ### Digital Account Opening & eKYC Platform
 
-[![Status](https://img.shields.io/badge/Status-In_Production-10B981?style=flat-square&logo=checkmarx&logoColor=white)]()
-[![Company](https://img.shields.io/badge/LEADS_Corporation-6366F1?style=flat-square)]()
-[![Client](https://img.shields.io/badge/Client-Dhaka_Bank_PLC-F59E0B?style=flat-square)]()
-[![Duration](https://img.shields.io/badge/Jan_2020–Oct_2021-F59E0B?style=flat-square)]()
-[![Instant](https://img.shields.io/badge/Instant-Account_Issuance_on_Approval-10B981?style=flat-square)]()
+![Status](https://img.shields.io/badge/Status-In_Production-10B981?style=flat-square&logo=checkmarx&logoColor=white)
+![Company](https://img.shields.io/badge/LEADS_Corporation-6366F1?style=flat-square)
+![Client](https://img.shields.io/badge/Client-Dhaka_Bank_PLC-F59E0B?style=flat-square)
+![Duration](https://img.shields.io/badge/Jan_2020–Oct_2021-F59E0B?style=flat-square)
+![Instant](https://img.shields.io/badge/Instant-Account_Issuance_on_Approval-10B981?style=flat-square)
 
 [← Back to Profile](../README.md) · [← All Projects](../README.md#-featured-projects)
 

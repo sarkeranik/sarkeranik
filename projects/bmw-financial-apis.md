@@ -4,10 +4,10 @@
 
 ### High-Performance API Ecosystems for Global Automotive Finance
 
-[![Status](https://img.shields.io/badge/Status-In_Production-10B981?style=flat-square&logo=checkmarx&logoColor=white)]()
-[![Company](https://img.shields.io/badge/BMW_Group_Malaysia-1C69D4?style=flat-square)]()
-[![Role](https://img.shields.io/badge/Role-Senior_Software_Developer-6366F1?style=flat-square)]()
-[![Duration](https://img.shields.io/badge/Duration-Aug_2025_–_Aug_2026-F59E0B?style=flat-square)]()
+![Status](https://img.shields.io/badge/Status-In_Production-10B981?style=flat-square&logo=checkmarx&logoColor=white)
+![Company](https://img.shields.io/badge/BMW_Group_Malaysia-1C69D4?style=flat-square)
+![Role](https://img.shields.io/badge/Role-Senior_Software_Developer-6366F1?style=flat-square)
+![Duration](https://img.shields.io/badge/Duration-Aug_2025_–_Aug_2026-F59E0B?style=flat-square)
 
 [← Back to Profile](../README.md) · [← All Projects](../README.md#-featured-projects)
 

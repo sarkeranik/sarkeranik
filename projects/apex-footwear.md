@@ -6,11 +6,11 @@
 
 [![Status](https://img.shields.io/badge/Status-In_Production-10B981?style=flat-square&logo=checkmarx&logoColor=white)](https://www.apex4u.com/)
 [![Live](https://img.shields.io/badge/Live-apex4u.com-10B981?style=flat-square&logo=safari&logoColor=white)](https://www.apex4u.com/)
-[![Company](https://img.shields.io/badge/Brain_Station_23-6366F1?style=flat-square)]()
-[![Client](https://img.shields.io/badge/Client-Apex_Footwear_Limited-F59E0B?style=flat-square)]()
-[![Duration](https://img.shields.io/badge/Nov_2021–Jul_2022-F59E0B?style=flat-square)]()
-[![Traffic](https://img.shields.io/badge/Traffic-100K%2B_Weekly_Visitors-10B981?style=flat-square)]()
-[![Certified](https://img.shields.io/badge/nopCommerce_Certified-98%25-F59E0B?style=flat-square)]()
+![Company](https://img.shields.io/badge/Brain_Station_23-6366F1?style=flat-square)
+![Client](https://img.shields.io/badge/Client-Apex_Footwear_Limited-F59E0B?style=flat-square)
+![Duration](https://img.shields.io/badge/Nov_2021–Jul_2022-F59E0B?style=flat-square)
+![Traffic](https://img.shields.io/badge/Traffic-100K%2B_Weekly_Visitors-10B981?style=flat-square)
+![Certified](https://img.shields.io/badge/nopCommerce_Certified-98%25-F59E0B?style=flat-square)
 
 [← Back to Profile](../README.md) · [← All Projects](../README.md#-featured-projects)
 

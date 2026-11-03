@@ -6,10 +6,10 @@
 
 [![Status](https://img.shields.io/badge/Status-In_Production-10B981?style=flat-square&logo=checkmarx&logoColor=white)](https://www.sailor.clothing/)
 [![Live](https://img.shields.io/badge/Live-sailor.clothing-10B981?style=flat-square&logo=safari&logoColor=white)](https://www.sailor.clothing/)
-[![Company](https://img.shields.io/badge/Brain_Station_23-6366F1?style=flat-square)]()
-[![Client](https://img.shields.io/badge/Client-Sailor_Clothing-F59E0B?style=flat-square)]()
-[![Duration](https://img.shields.io/badge/Nov_2021–Jul_2022-F59E0B?style=flat-square)]()
-[![Scale](https://img.shields.io/badge/Scale-10K%2B_Concurrent_Users-10B981?style=flat-square)]()
+![Company](https://img.shields.io/badge/Brain_Station_23-6366F1?style=flat-square)
+![Client](https://img.shields.io/badge/Client-Sailor_Clothing-F59E0B?style=flat-square)
+![Duration](https://img.shields.io/badge/Nov_2021–Jul_2022-F59E0B?style=flat-square)
+![Scale](https://img.shields.io/badge/Scale-10K%2B_Concurrent_Users-10B981?style=flat-square)
 
 [← Back to Profile](../README.md) · [← All Projects](../README.md#-featured-projects)
 

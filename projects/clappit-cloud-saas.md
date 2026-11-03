@@ -6,11 +6,11 @@
 
 [![Status](https://img.shields.io/badge/Status-In_Production-10B981?style=flat-square&logo=checkmarx&logoColor=white)](https://sweya.ai/products/clappit)
 [![Live](https://img.shields.io/badge/Live-sweya.ai/clappit-8B5CF6?style=flat-square&logo=safari&logoColor=white)](https://sweya.ai/products/clappit)
-[![Company](https://img.shields.io/badge/Sweya_AI-8B5CF6?style=flat-square)]()
-[![Role](https://img.shields.io/badge/Role-Founding_Engineer_→_Software_Engineer-EC4899?style=flat-square)]()
-[![Duration](https://img.shields.io/badge/Aug_2022–Apr_2023-F59E0B?style=flat-square)]()
-[![Impact](https://img.shields.io/badge/ClappBot-+70%25_User_Engagement-10B981?style=flat-square)]()
-[![Scale](https://img.shields.io/badge/Scale-100K%2B_Concurrent_Users-6366F1?style=flat-square)]()
+![Company](https://img.shields.io/badge/Sweya_AI-8B5CF6?style=flat-square)
+![Role](https://img.shields.io/badge/Role-Founding_Engineer_→_Software_Engineer-EC4899?style=flat-square)
+![Duration](https://img.shields.io/badge/Aug_2022–Apr_2023-F59E0B?style=flat-square)
+![Impact](https://img.shields.io/badge/ClappBot-+70%25_User_Engagement-10B981?style=flat-square)
+![Scale](https://img.shields.io/badge/Scale-100K%2B_Concurrent_Users-6366F1?style=flat-square)
 
 [← Back to Profile](../README.md) · [← All Projects](../README.md#-featured-projects)
 

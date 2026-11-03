@@ -4,11 +4,11 @@
 
 ### Multi-Tenant AI-Powered Customer Onboarding for Banking
 
-[![Status](https://img.shields.io/badge/Status-In_Production-10B981?style=flat-square&logo=checkmarx&logoColor=white)]()
-[![Company](https://img.shields.io/badge/LEADS_Corporation_Limited-8B5CF6?style=flat-square)]()
-[![Role](https://img.shields.io/badge/Role-Associate_Software_Engineer-EC4899?style=flat-square)]()
-[![Type](https://img.shields.io/badge/Type-Multi--tenant_SaaS-6366F1?style=flat-square)]()
-[![Onboarding](https://img.shields.io/badge/Onboarding-Days_→_5_Minutes-10B981?style=flat-square)]()
+![Status](https://img.shields.io/badge/Status-In_Production-10B981?style=flat-square&logo=checkmarx&logoColor=white)
+![Company](https://img.shields.io/badge/LEADS_Corporation_Limited-8B5CF6?style=flat-square)
+![Role](https://img.shields.io/badge/Role-Associate_Software_Engineer-EC4899?style=flat-square)
+![Type](https://img.shields.io/badge/Type-Multi--tenant_SaaS-6366F1?style=flat-square)
+![Onboarding](https://img.shields.io/badge/Onboarding-Days_→_5_Minutes-10B981?style=flat-square)
 
 [← Back to Profile](../README.md) · [← All Projects](../README.md#-featured-projects)
 
