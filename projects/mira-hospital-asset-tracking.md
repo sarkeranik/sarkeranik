@@ -11,7 +11,7 @@
 [![Duration](https://img.shields.io/badge/Jan–Jun_2025-F59E0B?style=flat-square)]()
 [![Impact](https://img.shields.io/badge/Impact-85%25_Overhead_Reduction-10B981?style=flat-square)]()
 
-[← Back to Profile](../GITHUB_PROFILE.md) · [← All Projects](../PROJECTS_INDEX.md)
+[← Back to Profile](../README.md) · [← All Projects](../README.md#-featured-projects)
 
 </div>
 
@@ -19,16 +19,16 @@
 
 ## 📋 TL;DR
 
-> **MIRA** is a production-grade real-time indoor asset tracking platform for hospitals. As **Technical Lead**, I architected the full solution — Clean Architecture .NET 8 backend, modular Angular frontend, OpenTelemetry observability, and a complete DevOps pipeline — reducing manual tracking overhead by **85%**.
+> **MIRA** is a production-grade real-time indoor asset tracking platform for hospitals. As **Technical Lead**, I architected the full solution — Clean Architecture .NET 8 backend, modular Angular frontend, OpenTelemetry observability, and a complete DevOps pipeline.
 
 | | |
 |---|---|
 | **Company** | Sweya AI |
-| **Role** | Technical Lead (Full-Stack) |
+| **Role** | Technical Lead |
 | **Period** | Jan 2025 – Jun 2025 |
 | **Domain** | Healthcare · Enterprise Asset Management |
 | **Stack Core** | .NET 8 · Angular · SignalR · OpenTelemetry · Docker |
-| **Key Result** | 85% reduction in manual asset tracking overhead |
+| **Key Result** | Zero-downtime production deployments with rolling updates |
 
 ---
 
@@ -115,12 +115,12 @@ graph TB
 | Layer | Technologies |
 |-------|-------------|
 | **Frontend** | Angular, NgRx, RxJS, TypeScript, Angular Material |
-| **Data Visualization** | ECharts, Syncfusion Charts |
+| **Data Visualization** | ECharts, Syncfusion |
 | **Real-time** | SignalR (WebSockets) — live asset location streaming |
 | **Auth / SSO** | Zitadel, OAuth2/OIDC, JWT, Google SSO, Azure AD |
 | **Backend** | .NET 8, ASP.NET Core, MediatR (CQRS) |
 | **Architecture** | Clean Architecture (4-layer), DDD, Microservices |
-| **Database** | PostgreSQL, EF Core, automated migrations |
+| **Database** | PostgreSQL, EF Core, automated database migrations |
 | **Background Jobs** | Hangfire — alerts, scheduled maintenance, reporting |
 | **Observability** | OpenTelemetry, Jaeger, Serilog |
 | **Testing** | Jest (Unit), Cypress (E2E) |
@@ -133,7 +133,6 @@ graph TB
 
 | Metric | Result |
 |--------|--------|
-| **Manual Overhead** | **85% reduction** in manual asset tracking overhead |
 | **Deployment** | Zero-downtime production deployments with rolling updates |
 | **Incident Detection** | Proactive — full distributed tracing via OpenTelemetry + Jaeger |
 | **Code Quality** | Jest + Cypress automated testing + strict CI/CD gates |
@@ -149,6 +148,6 @@ graph TB
 
 <div align="center">
 
-[← Back to Profile](../GITHUB_PROFILE.md) · [📁 All Projects](../PROJECTS_INDEX.md) · [💼 LinkedIn](https://linkedin.com/in/sarkeranik) · [📧 Contact](mailto:ach6266@gmail.com)
+[← Back to Profile](../README.md) · [📁 All Projects](../README.md#-featured-projects) · [💼 LinkedIn](https://linkedin.com/in/sarkeranik) · [📧 Contact](mailto:ach6266@gmail.com)
 
 </div>

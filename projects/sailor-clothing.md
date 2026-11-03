@@ -11,7 +11,7 @@
 [![Duration](https://img.shields.io/badge/Nov_2021–Jul_2022-F59E0B?style=flat-square)]()
 [![Scale](https://img.shields.io/badge/Scale-10K%2B_Concurrent_Users-10B981?style=flat-square)]()
 
-[← Back to Profile](../GITHUB_PROFILE.md) · [← All Projects](../PROJECTS_INDEX.md)
+[← Back to Profile](../README.md) · [← All Projects](../README.md#-featured-projects)
 
 </div>
 
@@ -129,6 +129,6 @@ graph TB
 
 <div align="center">
 
-[← Back to Profile](../GITHUB_PROFILE.md) · [📁 All Projects](../PROJECTS_INDEX.md) · [💼 LinkedIn](https://linkedin.com/in/sarkeranik) · [📧 Contact](mailto:ach6266@gmail.com)
+[← Back to Profile](../README.md) · [📁 All Projects](../README.md#-featured-projects) · [💼 LinkedIn](https://linkedin.com/in/sarkeranik) · [📧 Contact](mailto:ach6266@gmail.com)
 
 </div>

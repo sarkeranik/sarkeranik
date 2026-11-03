@@ -4,14 +4,13 @@
 
 ### Multi-Tenant AI-Powered Customer Onboarding for Banking
 
-[![Status](https://img.shields.io/badge/Status-In_Production-10B981?style=flat-square&logo=checkmarx&logoColor=white)](https://sweya.ai/verifid)
-[![Live](https://img.shields.io/badge/Live-sweya.ai/verifid-10B981?style=flat-square&logo=safari&logoColor=white)](https://sweya.ai/verifid)
-[![Company](https://img.shields.io/badge/Sweya_AI-8B5CF6?style=flat-square)]()
-[![Role](https://img.shields.io/badge/Role-Technical_Lead-EC4899?style=flat-square)]()
+[![Status](https://img.shields.io/badge/Status-In_Production-10B981?style=flat-square&logo=checkmarx&logoColor=white)]()
+[![Company](https://img.shields.io/badge/LEADS_Corporation_Limited-8B5CF6?style=flat-square)]()
+[![Role](https://img.shields.io/badge/Role-Associate_Software_Engineer-EC4899?style=flat-square)]()
 [![Type](https://img.shields.io/badge/Type-Multi--tenant_SaaS-6366F1?style=flat-square)]()
 [![Onboarding](https://img.shields.io/badge/Onboarding-Days_→_5_Minutes-10B981?style=flat-square)]()
 
-[← Back to Profile](../GITHUB_PROFILE.md) · [← All Projects](../PROJECTS_INDEX.md)
+[← Back to Profile](../README.md) · [← All Projects](../README.md#-featured-projects)
 
 </div>
 
@@ -23,8 +22,8 @@
 
 | | |
 |---|---|
-| **Company** | Sweya AI |
-| **Role** | Technical Lead |
+| **Company** | LEADS Corporation Limited |
+| **Role** | Associate Software Engineer |
 | **Domain** | Banking · FinTech · Digital Identity |
 | **Type** | Multi-tenant SaaS |
 | **AI Stack** | Google Vision AI · OCR · NLP · Biometric Matching |
@@ -34,11 +33,11 @@
 
 ## 🏦 Banking Clients Powered by VerifID
 
-| Institution | Onboarding Mode | Database | Live |
-|-------------|-----------------|---------|------|
-| **IPDC Finance PLC** | Self-service + Agent-assisted | Oracle DB | [ipdc.com](https://ipdc.com/) |
-| **Southeast Bank PLC** | Self-service + Agent-assisted | Oracle DB | [southeastbank.com.bd](https://www.southeastbank.com.bd/?page=seb_mobile_app) |
-| **Dhaka Bank PLC (EZYBANK)** | Simplified & Regular eKYC tiers | SQL Server | [ezybank.dhakabank.com.bd](https://ezybank.dhakabank.com.bd/) |
+| Institution | Onboarding Mode | Database |
+|-------------|-----------------|---------|
+| **IPDC Finance PLC** | Self-service + Agent-assisted | Oracle DB |
+| **Southeast Bank PLC** | Self-service + Agent-assisted | Oracle DB |
+| **Dhaka Bank PLC (EZYBANK)** | Simplified & Regular eKYC tiers | SQL Server |
 
 ---
 
@@ -171,6 +170,6 @@ graph TB
 
 <div align="center">
 
-[← Back to Profile](../GITHUB_PROFILE.md) · [📁 All Projects](../PROJECTS_INDEX.md) · [💼 LinkedIn](https://linkedin.com/in/sarkeranik) · [📧 Contact](mailto:ach6266@gmail.com)
+[← Back to Profile](../README.md) · [📁 All Projects](../README.md#-featured-projects) · [💼 LinkedIn](https://linkedin.com/in/sarkeranik) · [📧 Contact](mailto:ach6266@gmail.com)
 
 </div>

@@ -4,14 +4,13 @@
 
 ### Digital Account Opening & eKYC Platform
 
-[![Status](https://img.shields.io/badge/Status-In_Production-10B981?style=flat-square&logo=checkmarx&logoColor=white)](https://ezybank.dhakabank.com.bd/ekyc/Home/Login)
-[![Live](https://img.shields.io/badge/Live-ezybank.dhakabank.com.bd-10B981?style=flat-square&logo=safari&logoColor=white)](https://ezybank.dhakabank.com.bd/ekyc/Home/Login)
+[![Status](https://img.shields.io/badge/Status-In_Production-10B981?style=flat-square&logo=checkmarx&logoColor=white)]()
 [![Company](https://img.shields.io/badge/LEADS_Corporation-6366F1?style=flat-square)]()
 [![Client](https://img.shields.io/badge/Client-Dhaka_Bank_PLC-F59E0B?style=flat-square)]()
 [![Duration](https://img.shields.io/badge/Jan_2020–Oct_2021-F59E0B?style=flat-square)]()
 [![Instant](https://img.shields.io/badge/Instant-Account_Issuance_on_Approval-10B981?style=flat-square)]()
 
-[← Back to Profile](../GITHUB_PROFILE.md) · [← All Projects](../PROJECTS_INDEX.md)
+[← Back to Profile](../README.md) · [← All Projects](../README.md#-featured-projects)
 
 </div>
 
@@ -100,12 +99,12 @@ graph TB
 | Layer | Technologies |
 |-------|-------------|
 | **Frontend** | Vue.js, Vuex, HTML5, CSS3 |
-| **Backend** | .NET Core, ASP.NET Core Web API, EF Core, Dapper |
-| **Auth** | JWT, OAuth2 |
+| **Backend** | .NET Core, ASP.NET Core Web API, EF Core |
+| **Auth** | JWT |
 | **AI / Vision** | Google Vision API, OCR, Biometric Matching, Liveness Detection |
 | **API Gateway** | Ocelot — centralized routing and auth enforcement |
 | **Messaging** | RabbitMQ — async verification event processing |
-| **Database** | Microsoft SQL Server |
+| **Database** | SQL Server |
 | **Architecture** | Microservices, RESTful APIs |
 
 ---
@@ -129,6 +128,6 @@ graph TB
 
 <div align="center">
 
-[← Back to Profile](../GITHUB_PROFILE.md) · [📁 All Projects](../PROJECTS_INDEX.md) · [💼 LinkedIn](https://linkedin.com/in/sarkeranik) · [📧 Contact](mailto:ach6266@gmail.com)
+[← Back to Profile](../README.md) · [📁 All Projects](../README.md#-featured-projects) · [💼 LinkedIn](https://linkedin.com/in/sarkeranik) · [📧 Contact](mailto:ach6266@gmail.com)
 
 </div>

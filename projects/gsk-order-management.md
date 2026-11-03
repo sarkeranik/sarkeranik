@@ -4,14 +4,13 @@
 
 ### Enterprise Order Orchestration Platform for GlaxoSmithKline
 
-[![Status](https://img.shields.io/badge/Status-In_Production-10B981?style=flat-square&logo=checkmarx&logoColor=white)](https://sweya.ai/products/regulatory-ai)
-[![Live](https://img.shields.io/badge/Live-sweya.ai-10B981?style=flat-square&logo=safari&logoColor=white)](https://sweya.ai/products/regulatory-ai)
+[![Status](https://img.shields.io/badge/Status-In_Production-10B981?style=flat-square&logo=checkmarx&logoColor=white)]()
 [![Company](https://img.shields.io/badge/Sweya_AI_(Client:_GSK)-8B5CF6?style=flat-square)]()
 [![Role](https://img.shields.io/badge/Role-Sr._SE_→_Technical_Lead-EC4899?style=flat-square)]()
 [![Duration](https://img.shields.io/badge/Apr_2023–Jan_2025-F59E0B?style=flat-square)]()
 [![Pattern](https://img.shields.io/badge/Pattern-Event--Driven_Microservices-6366F1?style=flat-square)]()
 
-[← Back to Profile](../GITHUB_PROFILE.md) · [← All Projects](../PROJECTS_INDEX.md)
+[← Back to Profile](../README.md) · [← All Projects](../README.md#-featured-projects)
 
 </div>
 
@@ -24,7 +23,7 @@
 | | |
 |---|---|
 | **Company** | Sweya AI |
-| **Client** | GlaxoSmithKline (GSK) |
+| **Client** | GSK |
 | **Role** | Senior Software Engineer → Technical Lead |
 | **Period** | Apr 2023 – Jan 2025 |
 | **Domain** | Pharmaceutical · Supply Chain · Enterprise Finance |
@@ -112,7 +111,7 @@ graph LR
 | **Auth** | Zitadel, OAuth2/OIDC, JWT, Casbin RBAC |
 | **Backend** | .NET, ASP.NET Core Web API, MediatR (CQRS) |
 | **Architecture** | DDD, Event-Driven, Microservices, Clean Architecture |
-| **Event Streaming** | Apache Kafka — order state events |
+| **Event Streaming** | Kafka — order state events |
 | **Messaging** | RabbitMQ — notification events |
 | **Database** | PostgreSQL, EF Core, Unit of Work, Audit Trail |
 | **Background Jobs** | Hangfire — order expiry checks, scheduled reports |
@@ -140,6 +139,6 @@ graph LR
 
 <div align="center">
 
-[← Back to Profile](../GITHUB_PROFILE.md) · [📁 All Projects](../PROJECTS_INDEX.md) · [💼 LinkedIn](https://linkedin.com/in/sarkeranik) · [📧 Contact](mailto:ach6266@gmail.com)
+[← Back to Profile](../README.md) · [📁 All Projects](../README.md#-featured-projects) · [💼 LinkedIn](https://linkedin.com/in/sarkeranik) · [📧 Contact](mailto:ach6266@gmail.com)
 
 </div>

@@ -4,14 +4,13 @@
 
 ### Next-Gen Digital Banking Infrastructure at LEADS Corporation
 
-[![Status](https://img.shields.io/badge/Status-In_Production-10B981?style=flat-square&logo=checkmarx&logoColor=white)](https://leads.com.bd/banking-solutions/core-banking-solution/)
-[![Live](https://img.shields.io/badge/Live-LEADS_Corp_Banking-10B981?style=flat-square&logo=safari&logoColor=white)](https://leads.com.bd/banking-solutions/core-banking-solution/)
+[![Status](https://img.shields.io/badge/Status-In_Production-10B981?style=flat-square&logo=checkmarx&logoColor=white)]()
 [![Company](https://img.shields.io/badge/LEADS_Corporation-6366F1?style=flat-square)]()
 [![Duration](https://img.shields.io/badge/Jan_2020–Oct_2021-F59E0B?style=flat-square)]()
 [![Award](https://img.shields.io/badge/🏆_Award-Significant_Contributor_Sep_2021-F59E0B?style=flat-square)]()
-[![Impact](https://img.shields.io/badge/Impact-50%25%2B_API_Perf_Improvement-10B981?style=flat-square)]()
+[![Impact](https://img.shields.io/badge/Impact-30–40%25_Performance_Gain-10B981?style=flat-square)]()
 
-[← Back to Profile](../GITHUB_PROFILE.md) · [← All Projects](../PROJECTS_INDEX.md)
+[← Back to Profile](../README.md) · [← All Projects](../README.md#-featured-projects)
 
 </div>
 
@@ -19,7 +18,7 @@
 
 ## 📋 TL;DR
 
-> Migrated legacy banking systems to modern **.NET Core 3.1 microservices** for LEADS Corporation, delivering the **Next-Gen Core Banking System** for multiple Bangladeshi banks. Built **90+ SPA pages** (Vue.js) and **100+ RESTful APIs**, resolved critical PL/SQL bottlenecks improving API response time by **50%+**, and was awarded **"A Significant Contributor"** in Sep 2021.
+> Migrated legacy banking systems to modern **.NET Core 3.1 microservices** for LEADS Corporation, delivering the **Next-Gen Core Banking System** for multiple Bangladeshi banks. Built **90+ SPA pages** (Vue.js) and **100+ RESTful APIs**, resolved critical PL/SQL bottlenecks to cut average API response time, and was awarded **"A Significant Contributor"** in Sep 2021.
 
 | | |
 |---|---|
@@ -40,7 +39,7 @@ BEFORE (Legacy System)                    AFTER (Modernized)
 ❌ Monolithic .NET Framework              ✅ .NET Core 3.1 Microservices
 ❌ Tightly coupled codebase               ✅ Clean separation of concerns
 ❌ Branch-only customer onboarding        ✅ Fully digital eKYC onboarding
-❌ Slow PL/SQL stored procedures          ✅ 50%+ API response time improvement
+❌ Slow PL/SQL stored procedures          ✅ Faster average API response time
 ❌ Manual identity verification           ✅ AI-powered OCR + biometric matching
 ❌ Days to open a bank account            ✅ Minutes to complete digital onboarding
 ❌ No event-driven architecture           ✅ RabbitMQ async event processing
@@ -58,7 +57,7 @@ BEFORE (Legacy System)                    AFTER (Modernized)
 - Integrated **Google Vision AI** for OCR document extraction and biometric face matching
 - Set up **Ocelot API Gateway** for centralized routing, authentication, and API management
 - Implemented **RabbitMQ** for asynchronous verification event processing
-- Resolved critical security and performance bottlenecks in legacy **PL/SQL stored procedures** — improving average API response time by **50%+**
+- Resolved critical security and performance bottlenecks in legacy **PL/SQL stored procedures** — reducing average API response time
 - Collaborated with multiple bank compliance and operations teams to validate workflows against Bangladesh Bank regulatory requirements
 - Awarded **"A Significant Contributor"** by LEADS Corporation for delivering the next-gen Core Banking System
 
@@ -121,14 +120,14 @@ graph TB
 
 | Layer | Technologies |
 |-------|-------------|
-| **Backend** | .NET Core 3.1, ASP.NET Core Web API, C# |
+| **Backend** | .NET Core 3.1, ASP.NET Core Web API |
 | **Frontend** | Vue.js, Vuex, HTML5, CSS3 (90+ SPA pages) |
 | **Auth** | JWT, OAuth2 |
 | **AI / Vision** | Google Vision API, OCR, NLP, Biometric Matching, Liveness Detection |
 | **API Gateway** | Ocelot — centralized routing, auth, rate limiting |
 | **Messaging** | RabbitMQ — async verification event processing |
 | **Database** | Oracle DB, Microsoft SQL Server |
-| **ORM** | Entity Framework Core, Dapper |
+| **ORM** | EF Core, Dapper |
 | **Legacy** | PL/SQL stored procedures (performance optimization) |
 | **Architecture** | Microservices, RESTful APIs |
 
@@ -138,7 +137,7 @@ graph TB
 
 | Metric | Result |
 |--------|--------|
-| **API Response Time** | **50%+** improvement via PL/SQL optimization |
+| **Performance** | **30–40% performance gain** from the monolith-to-microservices migration |
 | **Pages Delivered** | **90+** SPA pages (Vue.js) |
 | **APIs Built** | **100+** RESTful backend APIs |
 | **Digital Transformation** | 3 banks fully digitized their customer onboarding process |
@@ -148,12 +147,12 @@ graph TB
 
 ## 🏷️ Skills Demonstrated
 
-`.NET Core 3.1` `ASP.NET Core` `C#` `Vue.js` `Vuex` `Google Vision API` `OCR` `NLP` `Biometric Matching` `Liveness Detection` `Ocelot API Gateway` `RabbitMQ` `Oracle DB` `SQL Server` `EF Core` `Dapper` `PL/SQL` `JWT` `OAuth2` `Microservices` `eKYC`
+`.NET Core 3.1` `ASP.NET Core` `Vue.js` `Vuex` `Google Vision API` `OCR` `NLP` `Biometric Matching` `Liveness Detection` `Ocelot API Gateway` `RabbitMQ` `Oracle DB` `SQL Server` `EF Core` `Dapper` `PL/SQL` `JWT` `OAuth2` `Microservices` `eKYC`
 
 ---
 
 <div align="center">
 
-[← Back to Profile](../GITHUB_PROFILE.md) · [📁 All Projects](../PROJECTS_INDEX.md) · [💼 LinkedIn](https://linkedin.com/in/sarkeranik) · [📧 Contact](mailto:ach6266@gmail.com)
+[← Back to Profile](../README.md) · [📁 All Projects](../README.md#-featured-projects) · [💼 LinkedIn](https://linkedin.com/in/sarkeranik) · [📧 Contact](mailto:ach6266@gmail.com)
 
 </div>

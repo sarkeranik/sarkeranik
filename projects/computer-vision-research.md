@@ -9,7 +9,7 @@
 [![Domain](https://img.shields.io/badge/Domain-Human_Pose_Estimation-8B5CF6?style=flat-square)]()
 [![Type](https://img.shields.io/badge/Type-Research_Paper-EC4899?style=flat-square)]()
 
-[← Back to Profile](../GITHUB_PROFILE.md) · [← All Projects](../PROJECTS_INDEX.md)
+[← Back to Profile](../README.md) · [← All Projects](../README.md#-featured-projects)
 
 </div>
 
@@ -128,6 +128,6 @@ Final stage synthesizes spatial data (from segmentation) + semantic labels (from
 
 <div align="center">
 
-[← Back to Profile](../GITHUB_PROFILE.md) · [📁 All Projects](../PROJECTS_INDEX.md) · [💼 LinkedIn](https://linkedin.com/in/sarkeranik) · [📧 Contact](mailto:ach6266@gmail.com)
+[← Back to Profile](../README.md) · [📁 All Projects](../README.md#-featured-projects) · [💼 LinkedIn](https://linkedin.com/in/sarkeranik) · [📧 Contact](mailto:ach6266@gmail.com)
 
 </div>

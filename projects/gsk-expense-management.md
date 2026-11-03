@@ -4,14 +4,13 @@
 
 ### Enterprise Expense Workflow Platform for GlaxoSmithKline
 
-[![Status](https://img.shields.io/badge/Status-In_Production-10B981?style=flat-square&logo=checkmarx&logoColor=white)](https://sweya.ai/products/regulatory-ai)
-[![Live](https://img.shields.io/badge/Live-sweya.ai-10B981?style=flat-square&logo=safari&logoColor=white)](https://sweya.ai/products/regulatory-ai)
+[![Status](https://img.shields.io/badge/Status-In_Production-10B981?style=flat-square&logo=checkmarx&logoColor=white)]()
 [![Company](https://img.shields.io/badge/Sweya_AI_(Client:_GSK)-8B5CF6?style=flat-square)]()
 [![Role](https://img.shields.io/badge/Role-Sr._SE_→_Technical_Lead-EC4899?style=flat-square)]()
 [![Duration](https://img.shields.io/badge/Apr_2023–Jan_2025-F59E0B?style=flat-square)]()
 [![Impact](https://img.shields.io/badge/Impact-500K%2B_Transactions/Month-10B981?style=flat-square)]()
 
-[← Back to Profile](../GITHUB_PROFILE.md) · [← All Projects](../PROJECTS_INDEX.md)
+[← Back to Profile](../README.md) · [← All Projects](../README.md#-featured-projects)
 
 </div>
 
@@ -19,16 +18,15 @@
 
 ## 📋 TL;DR
 
-> A secure, enterprise-grade **Expense Management System** for GlaxoSmithKline (GSK). Features DDD .NET backend with Casbin RBAC, real-time SignalR notifications, and full audit trails — handling **500K+ monthly transactions** with zero compliance gaps.
+> A secure, enterprise-grade **Expense Management System** for GlaxoSmithKline (GSK). Features DDD .NET backend with Casbin RBAC, real-time SignalR notifications, and full audit trails.
 
 | | |
 |---|---|
 | **Company** | Sweya AI |
-| **Client** | GlaxoSmithKline (GSK) — global pharma leader |
+| **Client** | GSK |
 | **Role** | Senior Software Engineer → Technical Lead |
 | **Period** | Apr 2023 – Jan 2025 |
 | **Domain** | Healthcare · Enterprise Finance · Compliance |
-| **Scale** | 500K+ monthly transactions |
 
 ---
 
@@ -132,7 +130,6 @@ graph TB
 
 | Metric | Result |
 |--------|--------|
-| **Monthly Volume** | **500K+** expense transactions processed securely |
 | **Auditability** | Fully auditable platform — immutable audit trails for every action |
 | **Authorization Flexibility** | Casbin RBAC — permission changes without code deployments |
 | **Real-time** | SignalR notifications eliminated approval email chains |
@@ -148,6 +145,6 @@ graph TB
 
 <div align="center">
 
-[← Back to Profile](../GITHUB_PROFILE.md) · [📁 All Projects](../PROJECTS_INDEX.md) · [💼 LinkedIn](https://linkedin.com/in/sarkeranik) · [📧 Contact](mailto:ach6266@gmail.com)
+[← Back to Profile](../README.md) · [📁 All Projects](../README.md#-featured-projects) · [💼 LinkedIn](https://linkedin.com/in/sarkeranik) · [📧 Contact](mailto:ach6266@gmail.com)
 
 </div>

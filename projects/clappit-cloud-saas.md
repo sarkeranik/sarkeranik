@@ -7,12 +7,12 @@
 [![Status](https://img.shields.io/badge/Status-In_Production-10B981?style=flat-square&logo=checkmarx&logoColor=white)](https://sweya.ai/products/clappit)
 [![Live](https://img.shields.io/badge/Live-sweya.ai/clappit-8B5CF6?style=flat-square&logo=safari&logoColor=white)](https://sweya.ai/products/clappit)
 [![Company](https://img.shields.io/badge/Sweya_AI-8B5CF6?style=flat-square)]()
-[![Role](https://img.shields.io/badge/Role-Founding_Engineer-EC4899?style=flat-square)]()
+[![Role](https://img.shields.io/badge/Role-Founding_Engineer_→_Software_Engineer-EC4899?style=flat-square)]()
 [![Duration](https://img.shields.io/badge/Aug_2022–Apr_2023-F59E0B?style=flat-square)]()
 [![Impact](https://img.shields.io/badge/ClappBot-+70%25_User_Engagement-10B981?style=flat-square)]()
 [![Scale](https://img.shields.io/badge/Scale-100K%2B_Concurrent_Users-6366F1?style=flat-square)]()
 
-[← Back to Profile](../GITHUB_PROFILE.md) · [← All Projects](../PROJECTS_INDEX.md)
+[← Back to Profile](../README.md) · [← All Projects](../README.md#-featured-projects)
 
 </div>
 
@@ -20,7 +20,7 @@
 
 ## 📋 TL;DR
 
-> As **Founding Engineer**, I architected and shipped an AI-powered cloud infrastructure SaaS from zero to production — Nx monorepo frontend (Angular 17 + Next.js 14), DDD .NET backend, multi-tenant notification microservice, and **ClappBot** (Rasa AI chatbot) that drove **+70% user engagement**. Scaled to **100K+ concurrent users**.
+> As **Founding Engineer**, I architected and shipped an AI-powered cloud infrastructure SaaS from zero to production — Nx monorepo frontend (Angular 17 + Next.js 14), DDD .NET backend, multi-tenant notification microservice, and **ClappBot** (Rasa AI chatbot) that drove **+70% user engagement**.
 
 | | |
 |---|---|
@@ -39,7 +39,7 @@ ClappBot is a **conversational AI interface** built on the **Rasa platform**, en
 
 ```
 User: "Deploy my staging pipeline with the latest build"
-ClappBot: "Deploying staging-pipeline-v2.3.1 → Kubernetes cluster... ✅ Done in 48s"
+ClappBot: "Deploying staging-pipeline-v2.3.1 → Kubernetes cluster... ✅ Done"
 
 User: "Roll back production to last stable"
 ClappBot: "Rolling back prod to v2.2.9 via ArgoCD... ✅ Rollback complete"
@@ -121,12 +121,12 @@ graph TB
 | Layer | Technologies |
 |-------|-------------|
 | **Frontend** | Angular 17, Next.js 14, Nx Monorepo, TypeScript |
-| **Shared Libraries** | Nx shared — Auth, Core Services, UI Components |
+| **Shared Libraries** | Nx monorepo — shared libraries for auth, core services and UI |
 | **Backend** | .NET Core, ASP.NET Core Web API, MediatR (CQRS) |
 | **Architecture** | DDD, Clean Architecture, Microservices |
 | **AI Chatbot** | Rasa Platform (ClappBot) — NLU + Dialogue Management |
 | **Auth** | Zitadel, OAuth2/OIDC, JWT |
-| **Event Streaming** | Apache Kafka — event-driven communication |
+| **Event Streaming** | Kafka — event-driven communication |
 | **Messaging** | RabbitMQ — reliable message processing |
 | **Caching** | Redis + MessagePack + EFCoreSecondLevelCacheInterceptor |
 | **Database** | PostgreSQL |
@@ -141,7 +141,7 @@ graph TB
 | Metric | Result |
 |--------|--------|
 | **User Engagement** | **+70%** following ClappBot AI chatbot launch |
-| **Concurrent Users** | Scaled to handle **100K+** concurrent users |
+| **Platform Reach** | Served multiple enterprise cloud infrastructure clients |
 | **Role** | Founding Engineer — defined architecture & standards from day one |
 | **Environments** | Multi-environment pipelines (dev → staging → prod) with automated rollback |
 | **Platform** | Served multiple enterprise cloud infrastructure clients |
@@ -156,6 +156,6 @@ graph TB
 
 <div align="center">
 
-[← Back to Profile](../GITHUB_PROFILE.md) · [📁 All Projects](../PROJECTS_INDEX.md) · [💼 LinkedIn](https://linkedin.com/in/sarkeranik) · [📧 Contact](mailto:ach6266@gmail.com)
+[← Back to Profile](../README.md) · [📁 All Projects](../README.md#-featured-projects) · [💼 LinkedIn](https://linkedin.com/in/sarkeranik) · [📧 Contact](mailto:ach6266@gmail.com)
 
 </div>

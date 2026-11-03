@@ -6,29 +6,34 @@
   <a href="https://www.linkedin.com/in/sarkeranik"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://github.com/sarkeranik"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
   <a href="mailto:ach6266@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://anik-sarker.io"><img src="https://img.shields.io/badge/Portfolio-6366F1?style=for-the-badge&logo=safari&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://sarkeranik.github.io"><img src="https://img.shields.io/badge/Portfolio-6366F1?style=for-the-badge&logo=safari&logoColor=white" alt="Portfolio"/></a>
   <img src="https://komarev.com/ghpvc/?username=sarkeranik&color=6366f1&style=for-the-badge&label=Profile+Views" alt="Profile Views"/>
 </p>
 
 <p align="center">
   <b>Senior Software Engineer · .NET · Angular · Microservices · DDD · CQRS · Clean Architecture</b><br/>
-  <sub>6+ years building scalable, secure cloud-native platforms · Currently @ BMW Group Malaysia 🚗</sub>
+<!-- sync:headline -->
+  <sub>6+ years building scalable, secure enterprise systems · Currently Senior Software Engineer @ Ørsted</sub>
+<!-- /sync:headline -->
 </p>
 
 ---
 
 ## 🧭 About Me
 
+<!-- sync:about -->
+
 ```text
-🏢  Currently    BMW Group Malaysia — Senior Software Developer (Jul 2025 – Present)
-                 Engineering high-performance API ecosystems for global automotive financial platforms
+🏢  Currently    Ørsted — Senior Software Engineer (Sep 2026 – Present)
 📍  Location     Kuala Lumpur, Malaysia
 🏗️  Specialty    Distributed systems · DDD · CQRS · Clean Architecture · Enterprise SaaS
-🎓  Education    BSc Computer Science — AIUB (GPA 3.58 / 4.0)
-🏆  Recognition  "A Significant Contributor" — LEADS Corporation (2021)
+🎓  Education    BSc Computer Science — AIUB (GPA 3.58/4.0)
+🏆  Recognition  "A Significant Contributor" — LEADS Corporation (Sep 2021)
 📜  Certified    nopCommerce Certified Developer — 98% score (Feb 2022)
-🗣️  Languages    English (Fluent) · Bengali (Native) · Hindi (Intermediate) 
+🗣️  Languages    Bangla (Native or bilingual proficiency) · English (Full professional proficiency) · Hindi (Limited working proficiency)
 ```
+
+<!-- /sync:about -->
 
 > *"I build architectures that are resilient by design — grounded in DDD, CQRS, and Clean Architecture principles. Not just code, but ownership end-to-end: from system design to production."*
 
@@ -36,16 +41,27 @@
 
 ## ⚡ Impact Highlights
 
-| Metric | Project |
-|--------|---------|
-| 🤖 **+70% user engagement** via AI chatbot (ClappBot) | Clappit Cloud SaaS |
-| 👥 **100,000+ weekly visitors** served reliably | Apex E-Commerce |
-| ⚡ **10,000+ concurrent users** at peak | Apex · Shwapno · Sailor |
-| 🕐 **Days → Minutes** digital onboarding time | 3 bank eKYC platforms |
-| 🏥 **Zero-downtime** real-time hospital asset tracking | MIRA |
-| 🔒 **500K+ monthly transactions** audited & secure | GSK Expense Management |
-| 🏅 **"Significant Contributor" Award** | LEADS Corporation (2021) |
-| 📊 **98% Certified** nopCommerce Developer | Brain Station 23 (2022) |
+<!-- sync:impact -->
+
+| Impact | Project |
+|---|---|
+| **260 automated tests** behind migrated React features | Ørsted (Pitwiz) |
+| **44 architecture diagrams** mapping 33 repositories | Ørsted (Pitwiz) |
+| **20–30% faster** query and page response times | BMW Financial Platform APIs |
+| **Zero-downtime releases** every 2-week sprint | BMW Financial Platform APIs |
+| **3+ .NET 8 microservices** built and owned | BMW Financial Platform APIs |
+| **+70% user engagement** via AI chatbot | Clappit (ClappBot) |
+| **100,000+ weekly visitors** served | Apex E-Commerce |
+| **10,000+ concurrent users** supported | Apex · Shwapno · Sailor |
+| **30–40% performance gain** migrating a 15+ year core-banking monolith to microservices | LEADS Corporation |
+| **Days → under 5 minutes** onboarding time | IPDC, Southeast Bank, Dhaka Bank eKYC |
+| **3 banking institutions** on one multi-tenant platform | VerifID |
+| **Zero-downtime** hospital asset tracking | MIRA |
+| **Awarded "A Significant Contributor"** | LEADS Corporation (2021) |
+| **98% nopCommerce Developer Certification** | Brain Station 23 (2022) |
+| **GPA 3.58/4.0** — BSc Computer Science | AIUB (2020) |
+
+<!-- /sync:impact -->
 
 ---
 
@@ -105,83 +121,133 @@
 
 ## 🗓️ Career Timeline
 
+<!-- sync:timeline -->
+
 ```mermaid
 timeline
-    title Career Journey — Anik Sarker
-    2019 – 2020 : AIUB — Computer Science Research
-                : Computer Vision Research (Human Pose Estimation)
-                : Data Mining & ML Projects (Heart Disease, Clustering)
-    Jan 2020 : LEADS Corporation Limited
-             : Associate Software Engineer
-             : Dhaka Bank EZYBANK (eKYC)
-             : IPDC Finance eKYC Platform
-             : Southeast Bank eKYC Platform
-             : Modernized legacy banking → microservices
-    Nov 2021 : Brain Station 23
-             : Associate Software Engineer
-             : Apex E-Commerce (100K+ weekly visitors)
-             : Shwapno E-Commerce Platform
-             : Sailor E-Commerce Platform
-             : 98% nopCommerce Certified Developer
-    Aug 2022 : Sweya AI — Software Engineer
-             : Clappit (Founding Engineer) — Cloud SaaS
-             : ClappBot AI chatbot (+70% engagement)
-    Apr 2023 : Sweya AI — Senior Software Engineer
-             : GSK Expense Management System
-             : GSK Order Management System
-    Jan 2025 : Sweya AI — Technical Lead
-             : MIRA — Hospital Asset Tracking (Technical Lead)
-             : VerifID — Multi-bank eKYC Platform
-    Jul 2025 : BMW Group Malaysia
-             : Senior Software Developer
-             : Global Automotive Financial Platforms
+    title Career Timeline
+    2019 – 2020 : AIUB — Academic & Research
+                : Computer Vision Research
+                : Data Mining Projects
+    Jan 2020 – Oct 2021 : LEADS Corporation Limited
+                        : VerifID eKYC Platform
+                        : Dhaka Bank EZYBANK
+                        : IPDC Finance eKYC
+                        : Southeast Bank eKYC
+    Nov 2021 – Jul 2022 : Brain Station 23
+                        : Apex E-Commerce
+                        : Shwapno E-Commerce
+                        : Sailor E-Commerce
+    Aug 2022 – Jun 2025 : Sweya AI
+                        : Clappit (Founding Engineer)
+                        : GSK Expense Management
+                        : GSK Order Management
+                        : MIRA Asset Tracking
+    Aug 2025 – Aug 2026 : BMW Group Malaysia
+                        : BMW Financial Platform APIs
+    Sep 2026 – Present  : Ørsted
+                        : Pitwiz Frontend Modernization
 ```
+
+<!-- /sync:timeline -->
 
 ---
 
 ## 💼 Professional Experience
 
+<!-- sync:recent-roles -->
+
+### 🌬️ Ørsted — Senior Software Engineer
+**Sep 2026 – Present · Kuala Lumpur, Malaysia · Hybrid**
+
+Working on Pitwiz, an internal Ørsted application for outage management, event classification and master-data administration. My focus is modernizing the frontend and making it easier to use and maintain.
+
+- Migrating Angular workflows to **React and TypeScript**. This covers classification, outages and three master-data views: Sites, Wind Turbine Generators and Site Capacity.
+- Building data-management features: inline editing, bulk actions, stale-draft recovery, interactive timelines and CSV exports.
+- Improving usability and **accessibility** with reusable loading skeletons, consistent sidebar interactions, keyboard navigation and reduced-motion support.
+- Testing migrated features with **260 automated tests** and six functional browser checks, plus type checking, linting and production-build checks.
+- Creating architecture documentation and visualization tools: **44 diagrams across 33 repositories** that show how the applications are structured and connected.
+- Using **AI-assisted engineering** workflows for analysis, implementation, testing and review against defined acceptance criteria.
+
+```mermaid
+graph LR
+    Legacy["Angular frontend (legacy)"] -->|Workflow-by-workflow migration| React["React + TypeScript frontend"]
+
+    subgraph Migrated Workflows
+        React --> Classification["Event Classification"]
+        React --> Outages["Outages"]
+        React --> MasterData["Master Data"]
+        MasterData --> Sites["Sites"]
+        MasterData --> WTG["Wind Turbine Generators"]
+        MasterData --> Capacity["Site Capacity"]
+    end
+
+    subgraph Quality Gates
+        Tests["260 automated tests"]
+        Browser["6 functional browser checks"]
+        Checks["Type check · Lint · Production build"]
+    end
+
+    React -.-> Tests
+    React -.-> Browser
+    React -.-> Checks
+
+    style Legacy fill:#1e1e1e,stroke:#333,stroke-width:2px,color:#fff
+    style React fill:#3b82f6,stroke:#2563eb,stroke-width:2px,color:#fff
+    style Classification fill:#10b981,stroke:#059669,stroke-width:2px,color:#fff
+    style Outages fill:#10b981,stroke:#059669,stroke-width:2px,color:#fff
+    style MasterData fill:#f59e0b,stroke:#d97706,stroke-width:2px,color:#fff
+    style Sites fill:#f59e0b,stroke:#d97706,stroke-width:2px,color:#fff
+    style WTG fill:#f59e0b,stroke:#d97706,stroke-width:2px,color:#fff
+    style Capacity fill:#f59e0b,stroke:#d97706,stroke-width:2px,color:#fff
+    style Tests fill:#8b5cf6,stroke:#7c3aed,stroke-width:2px,color:#fff
+    style Browser fill:#8b5cf6,stroke:#7c3aed,stroke-width:2px,color:#fff
+    style Checks fill:#8b5cf6,stroke:#7c3aed,stroke-width:2px,color:#fff
+```
+
+---
+
 ### 🚗 BMW Group Malaysia — Senior Software Developer
-**Jul 2025 – Present · Cyberjaya, Selangor · Hybrid**
+**Aug 2025 – Aug 2026 · Cyberjaya, Selangor, Malaysia · Hybrid**
 
-Engineering high-performance backend API ecosystems for global automotive financial platforms.
+Engineered robust, high-performance backend API ecosystems for BMW's global automotive financial platforms (MyAccount, BMWOne and MINI App) within a lean distributed Agile team of under 10 engineers in Cyberjaya. The platform handles complex financial transaction logic at automotive scale, on a secure cloud-native architecture with zero-downtime deployments.
 
-- Designing scalable **RESTful APIs** and microservices with **.NET 8** and **Clean Architecture** (API → Application → Domain → Infrastructure)
-- Implementing **CQRS with MediatR** and rich **DDD** domain models for complex financial transaction logic
-- Securing enterprise endpoints with **OAuth2/OIDC**, JWT, and fine-grained **RBAC**
-- Optimizing **EF Core** queries with SQL Server/PostgreSQL — transaction safety, Unit of Work, index tuning
-- Orchestrating async pipelines with **RabbitMQ/Kafka** and **Hangfire** background jobs
-- Zero-downtime **CI/CD** via **Azure DevOps** with full API observability and **Swagger/OpenAPI** documentation
+- Built and owned **3+ .NET 8 microservices** with RESTful APIs, using **Clean Architecture, DDD and CQRS (MediatR)** to model transaction logic for hire purchase, lease and balloon financing
+- Cut query and page response times by **20–30%** through EF Core optimization, index tuning on SQL Server and PostgreSQL, and frontend lazy loading with OnPush change detection
+- Delivered real-time **SignalR + ECharts** dashboards for approval pipelines, delinquency tracking and portfolio health, kept responsive at high data volumes with virtual scrolling and progressive loading
+- Built the **Angular 17 + NgRx** dealer financing portal: a multi-step loan wizard with product-specific validation and cross-session drafts, plus a shared component library used across customer, dealer and underwriting apps, all secured with **Zitadel OAuth2/OIDC**, JWT and fine-grained RBAC
+- Shipped to production every 2-week sprint with **zero downtime** via **Azure DevOps** CI/CD, backed by Jest and Cypress test suites, strict PR reviews and Serilog observability
 
 ```mermaid
 graph TD
-    Client["Frontend Applications"] -->|OAuth2 / OIDC| APIGateway["API Gateway"]
+    Apps["MyAccount · BMWOne · MINI App"] -->|OAuth2 / OIDC| Auth["Zitadel (JWT · RBAC)"]
+    Portal["Dealer Financing Portal (Angular 17 + NgRx)"] -->|OAuth2 / OIDC| Auth
+    Auth --> API[".NET 8 Web APIs"]
 
-    subgraph BMW["BMW Group — Microservices Architecture"]
-        APIGateway --> API[".NET 8 Web API"]
-        subgraph CA["Clean Architecture"]
+    subgraph Microservices Architecture
+        subgraph Clean Architecture
             API --> Application["Application Layer (MediatR / CQRS)"]
-            Application --> Domain["Domain Layer (DDD)"]
-            Application --> Infrastructure["Infrastructure Layer"]
+            Application --> Domain["Domain Layer (DDD: Hire Purchase · Lease · Balloon)"]
+            Application --> Infrastructure["Infrastructure Layer (EF Core)"]
         end
     end
 
     Infrastructure --> DB[("SQL Server / PostgreSQL")]
-    Infrastructure --> MessageBroker{"RabbitMQ / Kafka"}
-    Infrastructure --> Hangfire["Hangfire Background Jobs"]
-    MessageBroker --> Consumer["Event Consumers"]
+    API -->|SignalR| Dashboards["Real-time ECharts Dashboards"]
+    Dashboards --> Portal
 
-    style Client fill:#1e1e2e,stroke:#6366f1,color:#fff
-    style APIGateway fill:#3b82f6,stroke:#2563eb,color:#fff
-    style API fill:#8b5cf6,stroke:#7c3aed,color:#fff
-    style Application fill:#10b981,stroke:#059669,color:#fff
-    style Domain fill:#f59e0b,stroke:#d97706,color:#fff
-    style Infrastructure fill:#6366f1,stroke:#4f46e5,color:#fff
-    style DB fill:#ef4444,stroke:#dc2626,color:#fff
-    style MessageBroker fill:#ec4899,stroke:#db2777,color:#fff
-    style Hangfire fill:#14b8a6,stroke:#0d9488,color:#fff
-    style Consumer fill:#f97316,stroke:#ea580c,color:#fff
+    style Apps fill:#1e1e1e,stroke:#333,stroke-width:2px,color:#fff
+    style Portal fill:#1e1e1e,stroke:#333,stroke-width:2px,color:#fff
+    style Auth fill:#3b82f6,stroke:#2563eb,stroke-width:2px,color:#fff
+    style API fill:#8b5cf6,stroke:#7c3aed,stroke-width:2px,color:#fff
+    style Application fill:#10b981,stroke:#059669,stroke-width:2px,color:#fff
+    style Domain fill:#f59e0b,stroke:#d97706,stroke-width:2px,color:#fff
+    style Infrastructure fill:#6366f1,stroke:#4f46e5,stroke-width:2px,color:#fff
+    style DB fill:#ef4444,stroke:#dc2626,stroke-width:2px,color:#fff
+    style Dashboards fill:#ec4899,stroke:#db2777,stroke-width:2px,color:#fff
 ```
+
+<!-- /sync:recent-roles -->
 
 ---
 
@@ -253,7 +319,7 @@ Enterprise-grade **Expense Management System** for GlaxoSmithKline — one of th
 **Key achievements:**
 - Architected DDD backend with **Casbin RBAC** for fine-grained, policy-driven authorization
 - Built **SignalR** real-time notification infrastructure — instant approval updates, zero polling
-- Fully auditable platform with immutable audit trails for all 500K+ monthly transactions
+- Fully auditable platform with immutable audit trails for all user actions
 - **Casbin RBAC policies** flexible enough to change permissions without code deployments
 
 ```mermaid
@@ -487,7 +553,7 @@ Research focused on **human pose estimation** — combining segmentation algorit
 | Domain | Computer Vision · Human Pose Estimation |
 | Methods | Image Segmentation · Recognition Models · Dynamic Configuration |
 | Tools | Python · OpenCV · Machine Learning frameworks |
-| Outcome | Published research paper on hybrid segmentation + recognition approach |
+| Outcome | Authored research on a hybrid segmentation + recognition approach (AIUB Computer Vision Research Group) |
 
 ---
 
@@ -502,7 +568,7 @@ Research focused on **human pose estimation** — combining segmentation algorit
 
 ## 📁 Featured Projects
 
-> **15 projects · 13 in production · 6 industries** · Click any project title to view full details, architecture diagrams & live links.
+> **15 projects · 13 in production** · Click any project title to view full details, architecture diagrams & live links.
 
 ---
 
@@ -510,11 +576,12 @@ Research focused on **human pose estimation** — combining segmentation algorit
 
 | # | Project | Role | Period | Live | Key Result |
 |---|---------|------|--------|------|-----------|
-| 1 | [🚗 **BMW Financial Platform APIs**](./projects/bmw-financial-apis.md) | Senior Software Developer | Jul 2025 – Present | [![🔗](https://img.shields.io/badge/🔗-Live-0066B2?style=flat-square)](https://bmwfinance.myaccount.co.za/login) | Global automotive financial platform · .NET 8 + CQRS + DDD |
-| 2 | [🏥 **MIRA — Hospital Asset Tracking**](./projects/mira-hospital-asset-tracking.md) | **Technical Lead** | Jan–Jun 2025 | [![🔗](https://img.shields.io/badge/🔗-Live-10B981?style=flat-square)](https://sweya.ai/products/mira) | **85% overhead reduction** · .NET 8 · Angular · OpenTelemetry |
-| 3 | [💊 **GSK Expense Management**](./projects/gsk-expense-management.md) | Sr. SE → Tech Lead | Apr 2023–Jan 2025 | [![🔗](https://img.shields.io/badge/🔗-Live-10B981?style=flat-square)](https://sweya.ai/products/regulatory-ai) | **500K+ transactions/month** · DDD · Casbin RBAC · SignalR |
-| 4 | [📦 **GSK Order Management**](./projects/gsk-order-management.md) | Sr. SE → Tech Lead | Apr 2023–Jan 2025 | [![🔗](https://img.shields.io/badge/🔗-Live-10B981?style=flat-square)](https://sweya.ai/products/regulatory-ai) | Kafka event-driven pipeline · CQRS · ArgoCD GitOps |
-| 5 | [☁️ **Clappit — Cloud Infrastructure SaaS**](./projects/clappit-cloud-saas.md) | **Founding Engineer** | Aug 2022–Apr 2023 | [![🔗](https://img.shields.io/badge/🔗-Live-8B5CF6?style=flat-square)](https://sweya.ai/products/clappit) | **+70% engagement** via ClappBot AI · 100K+ concurrent users |
+| 1 | [🌬️ **Pitwiz — Outage Management**](./projects/orsted-pitwiz.md) | Senior Software Engineer | Sep 2026 – Present | — | **260 automated tests** · 44 diagrams across 33 repos · React + TypeScript |
+| 2 | [🚗 **BMW Financial Platform APIs**](./projects/bmw-financial-apis.md) | Senior Software Developer | Aug 2025 – Aug 2026 | — | Global automotive financial platform · .NET 8 + CQRS + DDD |
+| 3 | [🏥 **MIRA — Hospital Asset Tracking**](./projects/mira-hospital-asset-tracking.md) | Technical Lead | Jan 2025 – Jun 2025 | [![🔗](https://img.shields.io/badge/🔗-Live-10B981?style=flat-square)](https://sweya.ai/products/mira) | Zero-downtime rolling deployments · .NET 8 · Angular · OpenTelemetry |
+| 4 | [💊 **GSK Expense Management**](./projects/gsk-expense-management.md) | Sr. SE → Tech Lead | Apr 2023 – Jan 2025 | — | Fully auditable · DDD · Casbin RBAC · SignalR |
+| 5 | [📦 **GSK Order Management**](./projects/gsk-order-management.md) | Sr. SE → Tech Lead | Apr 2023 – Jan 2025 | — | Kafka event-driven pipeline · CQRS · ArgoCD GitOps |
+| 6 | [☁️ **Clappit — Cloud Infrastructure SaaS**](./projects/clappit-cloud-saas.md) | Founding Engineer → Software Engineer | Aug 2022 – Apr 2023 | [![🔗](https://img.shields.io/badge/🔗-Live-10B981?style=flat-square)](https://sweya.ai/products/clappit) | **+70% engagement** via ClappBot AI · Kubernetes · ArgoCD GitOps |
 
 ---
 
@@ -522,10 +589,10 @@ Research focused on **human pose estimation** — combining segmentation algorit
 
 | # | Project | Role | Period | Live | Key Result |
 |---|---------|------|--------|------|-----------|
-| 6 | [🏦 **Dhaka Bank EZYBANK**](./projects/dhaka-bank-ezybank.md) | Assoc. SE | Jan 2020–Oct 2021 | [![🔗](https://img.shields.io/badge/🔗-Live-10B981?style=flat-square)](https://ezybank.dhakabank.com.bd/ekyc/Home/Login) | **Instant account issuance** · Google Vision AI · eKYC |
-| 7 | [🏧 **IPDC Finance eKYC**](./projects/ipdc-finance-ekyc.md) | Assoc. SE | Jan 2020–Oct 2021 | [![🔗](https://img.shields.io/badge/🔗-Live-10B981?style=flat-square)](https://ipdc.com/) | OCR + NLP + Biometric · AWS S3 document storage |
-| 8 | [🏦 **Southeast Bank eKYC**](./projects/southeast-bank-ekyc.md) | Assoc. SE | Jan 2020–Oct 2021 | [![🔗](https://img.shields.io/badge/🔗-Live-10B981?style=flat-square)](https://www.southeastbank.com.bd/?page=seb_mobile_app) | Bangladesh Bank compliant · Face Matching + Liveness |
-| 9 | [🏛️ **Core Banking Modernisation**](./projects/core-banking-modernisation.md) | Assoc. SE | Jan 2020–Oct 2021 | [![🔗](https://img.shields.io/badge/🔗-Live-10B981?style=flat-square)](https://leads.com.bd/banking-solutions/core-banking-solution/) | 90+ pages · 100+ APIs · **50%+ perf** · 🏆 Award |
+| 7 | [🏦 **Dhaka Bank EZYBANK**](./projects/dhaka-bank-ezybank.md) | Assoc. SE | Jan 2020 – Oct 2021 | — | **Instant account issuance** · Google Vision AI · eKYC |
+| 8 | [🏧 **IPDC Finance eKYC**](./projects/ipdc-finance-ekyc.md) | Assoc. SE | Jan 2020 – Oct 2021 | — | OCR + NLP + Biometric · AWS S3 document storage |
+| 9 | [🏦 **Southeast Bank eKYC**](./projects/southeast-bank-ekyc.md) | Assoc. SE | Jan 2020 – Oct 2021 | — | Bangladesh Bank compliant · Face Matching + Liveness |
+| 10 | [🏛️ **Core Banking Modernisation**](./projects/core-banking-modernisation.md) | Assoc. SE | Jan 2020 – Oct 2021 | — | 90+ pages · 100+ APIs · **30–40% perf gain** · 🏆 Award |
 
 ---
 
@@ -533,9 +600,9 @@ Research focused on **human pose estimation** — combining segmentation algorit
 
 | # | Project | Role | Period | Live | Key Result |
 |---|---------|------|--------|------|-----------|
-| 10 | [👟 **Apex Footwear**](./projects/apex-footwear.md) | Assoc. SE | Nov 2021–Jul 2022 | [![🔗](https://img.shields.io/badge/🔗-Live-10B981?style=flat-square)](https://www.apex4u.com/) | **100K+ weekly visitors** · Facebook Shop · Knawat API |
-| 11 | [🛒 **Shwapno**](./projects/shwapno-retail.md) | Assoc. SE | Nov 2021–Jul 2022 | [![🔗](https://img.shields.io/badge/🔗-Live-10B981?style=flat-square)](https://www.shwapno.com/) | **10K+ concurrent users** · AWS Auto Scaling · Redis |
-| 12 | [👗 **Sailor Clothing**](./projects/sailor-clothing.md) | Assoc. SE | Nov 2021–Jul 2022 | [![🔗](https://img.shields.io/badge/🔗-Live-10B981?style=flat-square)](https://www.sailor.clothing/) | Knawat dropshipping · Facebook Shop · Custom plugins |
+| 11 | [👟 **Apex Footwear**](./projects/apex-footwear.md) | Assoc. SE | Nov 2021 – Jul 2022 | [![🔗](https://img.shields.io/badge/🔗-Live-10B981?style=flat-square)](https://www.apex4u.com/) | **100K+ weekly visitors** · Facebook Shop · Knawat API |
+| 12 | [🛒 **Shwapno**](./projects/shwapno-retail.md) | Assoc. SE | Nov 2021 – Jul 2022 | [![🔗](https://img.shields.io/badge/🔗-Live-10B981?style=flat-square)](https://www.shwapno.com/) | **10K+ concurrent users** · AWS Auto Scaling · Redis |
+| 13 | [👗 **Sailor Clothing**](./projects/sailor-clothing.md) | Assoc. SE | Nov 2021 – Jul 2022 | [![🔗](https://img.shields.io/badge/🔗-Live-10B981?style=flat-square)](https://www.sailor.clothing/) | Knawat dropshipping · Facebook Shop · Custom plugins |
 
 ---
 
@@ -543,8 +610,8 @@ Research focused on **human pose estimation** — combining segmentation algorit
 
 | # | Project | Institution | Year | Domain |
 |---|---------|------------|------|--------|
-| 13 | [🔬 **Computer Vision Research**](./projects/computer-vision-research.md) | AIUB | 2019–2020 | Human Pose Estimation · Segmentation + Recognition hybrid pipeline |
-| 14 | [🧠 **Data Mining & ML**](./projects/data-mining-ml.md) | AIUB | 2019–2020 | Heart Disease Classifier (supervised) · Breakfast Suggester (K-Means) |
+| 14 | [🔬 **Computer Vision Research**](./projects/computer-vision-research.md) | AIUB | 2019–2020 | Human Pose Estimation · Segmentation + Recognition hybrid pipeline |
+| 15 | [🧠 **Data Mining & ML**](./projects/data-mining-ml.md) | AIUB | 2019–2020 | Heart Disease Classifier (supervised) · Breakfast Suggester (K-Means) |
 
 ---
 
@@ -628,11 +695,15 @@ mindmap
 
 ## 🏅 Certifications & Recognition
 
+<!-- sync:credentials -->
+
 | Certification / Award | Issuer | Date | Score |
 |-----------------------|--------|------|-------|
 | 🏆 **"A Significant Contributor" Award** | LEADS Corporation | Sep 2021 | — |
 | 📜 **nopCommerce Certified Developer** | nopCommerce | Feb 2022 | **98%** |
 | 🎓 **BSc Computer Science** | AIUB | 2020 | GPA 3.58/4.0 |
+
+<!-- /sync:credentials -->
 
 ---
 
@@ -651,7 +722,7 @@ mindmap
     <img src="https://img.shields.io/badge/Follow_on_GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
   &nbsp;
-  <a href="https://anik-sarker.io">
+  <a href="https://sarkeranik.github.io">
     <img src="https://img.shields.io/badge/Visit_Portfolio-6366F1?style=for-the-badge&logo=safari&logoColor=white" alt="Portfolio"/>
   </a>
 </p>

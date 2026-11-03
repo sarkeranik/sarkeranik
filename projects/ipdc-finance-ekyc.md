@@ -4,14 +4,13 @@
 
 ### AI-Powered Digital Customer Onboarding for Non-Bank Finance
 
-[![Status](https://img.shields.io/badge/Status-In_Production-10B981?style=flat-square&logo=checkmarx&logoColor=white)](https://ipdc.com/)
-[![Live](https://img.shields.io/badge/Live-ipdc.com-10B981?style=flat-square&logo=safari&logoColor=white)](https://ipdc.com/)
+[![Status](https://img.shields.io/badge/Status-In_Production-10B981?style=flat-square&logo=checkmarx&logoColor=white)]()
 [![Company](https://img.shields.io/badge/LEADS_Corporation-6366F1?style=flat-square)]()
 [![Client](https://img.shields.io/badge/Client-IPDC_Finance_PLC-F59E0B?style=flat-square)]()
 [![Duration](https://img.shields.io/badge/Jan_2020–Oct_2021-F59E0B?style=flat-square)]()
 [![Speed](https://img.shields.io/badge/Onboarding-Days_→_5_Minutes-10B981?style=flat-square)]()
 
-[← Back to Profile](../GITHUB_PROFILE.md) · [← All Projects](../PROJECTS_INDEX.md)
+[← Back to Profile](../README.md) · [← All Projects](../README.md#-featured-projects)
 
 </div>
 
@@ -133,6 +132,6 @@ graph TB
 
 <div align="center">
 
-[← Back to Profile](../GITHUB_PROFILE.md) · [📁 All Projects](../PROJECTS_INDEX.md) · [💼 LinkedIn](https://linkedin.com/in/sarkeranik) · [📧 Contact](mailto:ach6266@gmail.com)
+[← Back to Profile](../README.md) · [📁 All Projects](../README.md#-featured-projects) · [💼 LinkedIn](https://linkedin.com/in/sarkeranik) · [📧 Contact](mailto:ach6266@gmail.com)
 
 </div>
