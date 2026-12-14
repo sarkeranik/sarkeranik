@@ -4,8 +4,8 @@
 
 ### Real-Time Indoor Asset Tracking for Enterprise Healthcare
 
-[![Status](https://img.shields.io/badge/Status-In_Production-10B981?style=flat-square&logo=checkmarx&logoColor=white)](https://sweya.ai/products/mira)
-[![Live](https://img.shields.io/badge/Live-sweya.ai/mira-10B981?style=flat-square&logo=safari&logoColor=white)](https://sweya.ai/products/mira)
+[![Status](https://img.shields.io/badge/Status-In_Production-10B981?style=flat-square&logo=checkmarx&logoColor=white)](https://sweya.ai/mira-indoor-asset-management/)
+[![Live](https://img.shields.io/badge/Live-sweya.ai/mira-10B981?style=flat-square&logo=safari&logoColor=white)](https://sweya.ai/mira-indoor-asset-management/)
 ![Company](https://img.shields.io/badge/Sweya_AI-8B5CF6?style=flat-square)
 ![Role](https://img.shields.io/badge/Role-Technical_Lead-EC4899?style=flat-square)
 ![Duration](https://img.shields.io/badge/Jan–Jun_2025-F59E0B?style=flat-square)

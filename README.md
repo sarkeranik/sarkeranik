@@ -47,6 +47,8 @@
 |---|---|
 | **260 automated tests** behind migrated React features | Ørsted (Pitwiz) |
 | **44 architecture diagrams** mapping 33 repositories | Ørsted (Pitwiz) |
+| **2,368 mismatched turbine-days** found in a full-year reconciliation of two turbine-data sources | Ørsted (Wind-Farm Data Quality) |
+| **5 backend services** moved from Azure Application Insights to AWS CloudWatch | Ørsted (Observability Migration) |
 | **20–30% faster** query and page response times | BMW Financial Platform APIs |
 | **Zero-downtime releases** every 2-week sprint | BMW Financial Platform APIs |
 | **3+ .NET 8 microservices** built and owned | BMW Financial Platform APIs |
@@ -138,7 +140,7 @@ timeline
                         : Apex E-Commerce
                         : Shwapno E-Commerce
                         : Sailor E-Commerce
-    Aug 2022 – Jun 2025 : Sweya AI
+    Aug 2022 – Jul 2025 : Sweya AI
                         : Clappit (Founding Engineer)
                         : GSK Expense Management
                         : GSK Order Management
@@ -147,6 +149,8 @@ timeline
                         : BMW Financial Platform APIs
     Sep 2026 – Present  : Ørsted
                         : Pitwiz Frontend Modernization
+                        : Wind-Farm Data Reconciliation
+                        : CloudWatch Observability Migration
 ```
 
 <!-- /sync:timeline -->
@@ -160,14 +164,19 @@ timeline
 ### 🌬️ Ørsted — Senior Software Engineer
 **Sep 2026 – Present · Kuala Lumpur, Malaysia · Hybrid**
 
-Working on Pitwiz, an internal Ørsted application for outage management, event classification and master-data administration. My focus is modernizing the frontend and making it easier to use and maintain.
+Working across Ørsted's wind-farm operations applications. The main one is Pitwiz, an internal application for outage management, event classification and master-data administration, where I modernize the frontend and make it easier to use and maintain. I also own turbine-data quality work, investigate production data incidents and move backend services from Azure to AWS observability.
 
 - Migrating Angular workflows to **React and TypeScript**. This covers classification, outages and three master-data views: Sites, Wind Turbine Generators and Site Capacity.
 - Building data-management features: inline editing, bulk actions, stale-draft recovery, interactive timelines and CSV exports.
+- Redesigning the Outages, Classification and Master Data pages from **Figma** designs with **PrimeReact and Tailwind CSS**. The work included filters saved in the URL, windfarm-scoped filters and dropdowns, saved column layouts, row selection with edit and bulk-edit panels, and CSV import that checks file structure and blocks changes to restricted fields.
 - Improving usability and **accessibility** with reusable loading skeletons, consistent sidebar interactions, keyboard navigation and reduced-motion support.
 - Testing migrated features with **260 automated tests** and six functional browser checks, plus type checking, linting and production-build checks.
+- Reconciling daily turbine production counts across two data sources in **SQL Server** and an automated batched workflow. A full-year run found **2,368 mismatched turbine-days**; results are upserted into production statistics and shown in drill-down dashboards.
+- Investigating **production data incidents** to root cause. One was a historical production mismatch in the data warehouse, which needed a fleet-wide scan, a prevention plan and a team handover. The other was an outage that never closed: I fixed it and found four more affected turbines.
+- Moving **5 backend services** from Azure Application Insights to **AWS CloudWatch**: code changes and pull requests, log levels set through **Helm** on **Kubernetes**, Application Insights secrets removed from **AWS Secrets Manager**, and releases through CI/CD pipelines. The first services were verified in dev, test and preprod.
+- Correcting the curtailment lost-time calculation in the **Azure Synapse** data warehouse and verifying it read-only against a wide range of production data.
 - Creating architecture documentation and visualization tools: **44 diagrams across 33 repositories** that show how the applications are structured and connected.
-- Using **AI-assisted engineering** workflows for analysis, implementation, testing and review against defined acceptance criteria.
+- Using **AI-assisted engineering** workflows for analysis, implementation, testing and review against defined acceptance criteria. This includes reusable agent skills (pull-request creation, meeting notes to tickets) and **MCP servers** for Figma and an internal database.
 
 ```mermaid
 graph LR
@@ -207,7 +216,7 @@ graph LR
 
 ---
 
-### 🚗 BMW Group Malaysia — Senior Software Developer
+### 🚗 BMW Group Malaysia — Senior Software Engineer
 **Aug 2025 – Aug 2026 · Cyberjaya, Selangor, Malaysia · Hybrid**
 
 Engineered robust, high-performance backend API ecosystems for BMW's global automotive financial platforms (MyAccount, BMWOne and MINI App) within a lean distributed Agile team of under 10 engineers in Cyberjaya. The platform handles complex financial transaction logic at automotive scale, on a secure cloud-native architecture with zero-downtime deployments.
@@ -577,11 +586,11 @@ Research focused on **human pose estimation** — combining segmentation algorit
 | # | Project | Role | Period | Live | Key Result |
 |---|---------|------|--------|------|-----------|
 | 1 | [🌬️ **Pitwiz — Outage Management**](./projects/orsted-pitwiz.md) | Senior Software Engineer | Sep 2026 – Present | — | **260 automated tests** · 44 diagrams across 33 repos · React + TypeScript |
-| 2 | [🚗 **BMW Financial Platform APIs**](./projects/bmw-financial-apis.md) | Senior Software Developer | Aug 2025 – Aug 2026 | — | Global automotive financial platform · .NET 8 + CQRS + DDD |
-| 3 | [🏥 **MIRA — Hospital Asset Tracking**](./projects/mira-hospital-asset-tracking.md) | Technical Lead | Jan 2025 – Jun 2025 | [![🔗](https://img.shields.io/badge/🔗-Live-10B981?style=flat-square)](https://sweya.ai/products/mira) | Zero-downtime rolling deployments · .NET 8 · Angular · OpenTelemetry |
+| 2 | [🚗 **BMW Financial Platform APIs**](./projects/bmw-financial-apis.md) | Senior Software Engineer | Aug 2025 – Aug 2026 | — | Global automotive financial platform · .NET 8 + CQRS + DDD |
+| 3 | [🏥 **MIRA — Hospital Asset Tracking**](./projects/mira-hospital-asset-tracking.md) | Technical Lead | Jan 2025 – Jun 2025 | [![🔗](https://img.shields.io/badge/🔗-Live-10B981?style=flat-square)](https://sweya.ai/mira-indoor-asset-management/) | Zero-downtime rolling deployments · .NET 8 · Angular · OpenTelemetry |
 | 4 | [💊 **GSK Expense Management**](./projects/gsk-expense-management.md) | Sr. SE → Tech Lead | Apr 2023 – Jan 2025 | — | Fully auditable · DDD · Casbin RBAC · SignalR |
 | 5 | [📦 **GSK Order Management**](./projects/gsk-order-management.md) | Sr. SE → Tech Lead | Apr 2023 – Jan 2025 | — | Kafka event-driven pipeline · CQRS · ArgoCD GitOps |
-| 6 | [☁️ **Clappit — Cloud Infrastructure SaaS**](./projects/clappit-cloud-saas.md) | Founding Engineer → Software Engineer | Aug 2022 – Apr 2023 | [![🔗](https://img.shields.io/badge/🔗-Live-10B981?style=flat-square)](https://sweya.ai/products/clappit) | **+70% engagement** via ClappBot AI · Kubernetes · ArgoCD GitOps |
+| 6 | [☁️ **Clappit — Cloud Infrastructure SaaS**](./projects/clappit-cloud-saas.md) | Founding Engineer → Software Engineer | Aug 2022 – Apr 2023 | [![🔗](https://img.shields.io/badge/🔗-Live-10B981?style=flat-square)](https://sweya.ai/clappit/) | **+70% engagement** via ClappBot AI · Kubernetes · ArgoCD GitOps |
 
 ---
 

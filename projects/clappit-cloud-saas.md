@@ -4,8 +4,8 @@
 
 ### AI-Powered Cloud Deployment & Management Platform
 
-[![Status](https://img.shields.io/badge/Status-In_Production-10B981?style=flat-square&logo=checkmarx&logoColor=white)](https://sweya.ai/products/clappit)
-[![Live](https://img.shields.io/badge/Live-sweya.ai/clappit-8B5CF6?style=flat-square&logo=safari&logoColor=white)](https://sweya.ai/products/clappit)
+[![Status](https://img.shields.io/badge/Status-In_Production-10B981?style=flat-square&logo=checkmarx&logoColor=white)](https://sweya.ai/clappit/)
+[![Live](https://img.shields.io/badge/Live-sweya.ai/clappit-8B5CF6?style=flat-square&logo=safari&logoColor=white)](https://sweya.ai/clappit/)
 ![Company](https://img.shields.io/badge/Sweya_AI-8B5CF6?style=flat-square)
 ![Role](https://img.shields.io/badge/Role-Founding_Engineer_→_Software_Engineer-EC4899?style=flat-square)
 ![Duration](https://img.shields.io/badge/Aug_2022–Apr_2023-F59E0B?style=flat-square)
