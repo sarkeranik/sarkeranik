@@ -439,7 +439,7 @@ Engineered highly scalable enterprise e-commerce platforms for **Apex Footwear**
 
 **Key achievements:**
 - Architected the core e-commerce engine using **.NET Core** and **nopCommerce**, extending the open-source framework with custom plugins and themes tailored to brand-specific workflows.
-- Handled massive promotional traffic spikes (**10K+ concurrent users**) by implementing **AWS Auto Scaling** (EC2, RDS) and **Redis caching** (session & product catalog), improving response times by **40%**.
+- Handled massive promotional traffic spikes (**10K+ concurrent users**) by implementing **AWS Auto Scaling** (EC2, RDS) and **Redis caching** (session & product catalog).
 - Integrated third-party ecosystems including **Facebook Shop API** for social commerce and **Knawat API** for dropshipping product catalogs.
 - Achieved a **98% score** on the official nopCommerce Certified Developer exam.
 - Deployed via **Azure DevOps CI/CD** pipelines with zero-downtime rolling updates.

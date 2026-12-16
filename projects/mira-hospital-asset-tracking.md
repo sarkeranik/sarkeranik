@@ -9,7 +9,7 @@
 ![Company](https://img.shields.io/badge/Sweya_AI-8B5CF6?style=flat-square)
 ![Role](https://img.shields.io/badge/Role-Technical_Lead-EC4899?style=flat-square)
 ![Duration](https://img.shields.io/badge/Jan–Jun_2025-F59E0B?style=flat-square)
-![Impact](https://img.shields.io/badge/Impact-85%25_Overhead_Reduction-10B981?style=flat-square)
+![Delivery](https://img.shields.io/badge/Delivery-Prototype_→_production_in_5–6_months-10B981?style=flat-square)
 
 [← Back to Profile](../README.md) · [← All Projects](../README.md#-featured-projects)
 

@@ -8,7 +8,6 @@
 ![Company](https://img.shields.io/badge/Sweya_AI_(Client:_GSK)-8B5CF6?style=flat-square)
 ![Role](https://img.shields.io/badge/Role-Sr._SE_→_Technical_Lead-EC4899?style=flat-square)
 ![Duration](https://img.shields.io/badge/Apr_2023–Jan_2025-F59E0B?style=flat-square)
-![Impact](https://img.shields.io/badge/Impact-500K%2B_Transactions/Month-10B981?style=flat-square)
 
 [← Back to Profile](../README.md) · [← All Projects](../README.md#-featured-projects)
 

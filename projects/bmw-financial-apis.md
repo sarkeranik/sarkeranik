@@ -32,7 +32,7 @@
 
 ## 🎯 What I Built
 
-As a Senior Software Developer, I worked across backend architecture, performance, real-time dashboards and the dealer-facing frontend:
+As a Senior Software Engineer, I worked across backend architecture, performance, real-time dashboards and the dealer-facing frontend:
 
 - **Built and owned 3+ .NET 8 microservices** with RESTful APIs, using Clean Architecture, DDD and CQRS (MediatR) to model transaction logic for hire purchase, lease and balloon financing.
 - **Cut query and page response times by 20–30%** through EF Core optimization, index tuning on SQL Server and PostgreSQL, and frontend lazy loading with OnPush change detection.
