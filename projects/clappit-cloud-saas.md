@@ -20,7 +20,7 @@
 
 ## 📋 TL;DR
 
-> As **Founding Engineer**, I architected and shipped an AI-powered cloud infrastructure SaaS from zero to production — Nx monorepo frontend (Angular 17 + Next.js 14), DDD .NET backend, multi-tenant notification microservice, and **ClappBot** (Rasa AI chatbot) that drove **+70% user engagement**.
+> As **Founding Engineer**, I architected and shipped an AI-powered cloud infrastructure SaaS from zero to production — Nx monorepo frontend (Angular 15 + Next.js 13), DDD .NET backend, multi-tenant notification microservice, and **ClappBot** (Rasa AI chatbot) that drove **+70% user engagement**.
 
 | | |
 |---|---|
@@ -52,7 +52,7 @@ This eliminated the need to navigate complex UI dashboards for common deployment
 ## 👨‍💼 My Role as Founding Engineer
 
 - Defined the **technical architecture** and engineering standards from day zero
-- Architected and shipped the **Nx monorepo** frontend (Angular 17 + Next.js 14) with shared libraries
+- Architected and shipped the **Nx monorepo** frontend (Angular 15 + Next.js 13) with shared libraries
 - Built the **DDD backend** for CI/CD pipeline and deployment management
 - Designed the **multi-tenant notification microservice** (Email/SMS/Push) with Kafka + RabbitMQ
 - Delivered **ClappBot** — AI chatbot for conversational infrastructure operations
@@ -65,8 +65,8 @@ This eliminated the need to navigate complex UI dashboards for common deployment
 ```mermaid
 graph TB
     subgraph Frontend["🖥️ Frontend — Nx Monorepo"]
-        A["⚡ Angular 17 App\nDeployment Management UI"]
-        B["🌐 Next.js 14 App\nMarketing + Documentation"]
+        A["⚡ Angular 15 App\nDeployment Management UI"]
+        B["🌐 Next.js 13 App\nMarketing + Documentation"]
         C["📦 Shared Libraries\nAuth · UI Components · Core Services"]
         A & B --> C
     end
@@ -120,7 +120,7 @@ graph TB
 
 | Layer | Technologies |
 |-------|-------------|
-| **Frontend** | Angular 17, Next.js 14, Nx Monorepo, TypeScript |
+| **Frontend** | Angular 15, Next.js 13, Nx Monorepo, TypeScript |
 | **Shared Libraries** | Nx monorepo — shared libraries for auth, core services and UI |
 | **Backend** | .NET Core, ASP.NET Core Web API, MediatR (CQRS) |
 | **Architecture** | DDD, Clean Architecture, Microservices |
@@ -150,7 +150,7 @@ graph TB
 
 ## 🏷️ Skills Demonstrated
 
-`.NET Core` `Angular 17` `Next.js 14` `Nx Monorepo` `Kubernetes` `Docker` `ArgoCD` `Helm` `Kafka` `RabbitMQ` `Redis` `PostgreSQL` `AWS` `OAuth2/OIDC` `DDD` `CQRS` `MediatR` `Werf` `GitHub Actions` `OpenTelemetry` `Microservices` `Rasa AI`
+`.NET Core` `Angular 15` `Next.js 13` `Nx Monorepo` `Kubernetes` `Docker` `ArgoCD` `Helm` `Kafka` `RabbitMQ` `Redis` `PostgreSQL` `AWS` `OAuth2/OIDC` `DDD` `CQRS` `MediatR` `Werf` `GitHub Actions` `OpenTelemetry` `Microservices` `Rasa AI`
 
 ---
 

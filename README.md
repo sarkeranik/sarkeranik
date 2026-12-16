@@ -13,7 +13,7 @@
 <p align="center">
   <b>Senior Software Engineer · .NET · Angular · Microservices · DDD · CQRS · Clean Architecture</b><br/>
 <!-- sync:headline -->
-  <sub>6+ years building scalable, secure enterprise systems · Currently Senior Software Engineer @ Ørsted</sub>
+  <sub>7+ years building scalable, secure enterprise systems · Currently Senior Software Engineer @ Ørsted</sub>
 <!-- /sync:headline -->
 </p>
 
@@ -384,15 +384,15 @@ AI-powered cloud infrastructure SaaS enabling teams to manage, deploy, and monit
 
 **Key achievements:**
 - Built **ClappBot** — an AI-powered deployment chatbot (Rasa) that drove **+70% user engagement**
-- Architected **Nx monorepo** spanning Angular 17 + Next.js 14 with shared libraries
+- Architected **Nx monorepo** spanning Angular 15 + Next.js 13 with shared libraries
 - Delivered a **multi-tenant notification microservice** (Email/SMS/Push) with Kafka + RabbitMQ
 - **ArgoCD GitOps** with self-healing, auto-rollbacks, and Helm chart management
 
 ```mermaid
 graph TB
     subgraph Frontend["Frontend — Nx Monorepo"]
-        A[Angular 17 App]
-        B[Next.js 14 App]
+        A[Angular 15 App]
+        B[Next.js 13 App]
         C[Shared Libraries · Auth · UI · Core]
         A & B --> C
     end
@@ -428,7 +428,7 @@ graph TB
     P[GitHub Actions · Werf · Docker] --> Infra
 ```
 
-**Stack:** `.NET Core` `Angular 17` `Next.js 14` `Nx Monorepo` `Kubernetes` `Docker` `ArgoCD` `Helm` `Kafka` `RabbitMQ` `AWS` `Rasa AI` `OpenTelemetry`
+**Stack:** `.NET Core` `Angular 15` `Next.js 13` `Nx Monorepo` `Kubernetes` `Docker` `ArgoCD` `Helm` `Kafka` `RabbitMQ` `AWS` `Rasa AI` `OpenTelemetry`
 
 ---
 
