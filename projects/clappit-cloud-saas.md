@@ -4,10 +4,10 @@
 
 ### AI-Powered Cloud Deployment & Management Platform
 
-[![Status](https://img.shields.io/badge/Status-In_Production-10B981?style=flat-square&logo=checkmarx&logoColor=white)](https://sweya.ai/clappit/)
-[![Live](https://img.shields.io/badge/Live-sweya.ai/clappit-8B5CF6?style=flat-square&logo=safari&logoColor=white)](https://sweya.ai/clappit/)
+[![Status](https://img.shields.io/badge/Status-In_Production-10B981?style=flat-square&logo=checkmarx&logoColor=white)](https://sweya.ai/products/clappit)
+[![Live](https://img.shields.io/badge/Live-sweya.ai/clappit-8B5CF6?style=flat-square&logo=safari&logoColor=white)](https://sweya.ai/products/clappit)
 ![Company](https://img.shields.io/badge/Sweya_AI-8B5CF6?style=flat-square)
-![Role](https://img.shields.io/badge/Role-Founding_Engineer_→_Software_Engineer-EC4899?style=flat-square)
+![Role](https://img.shields.io/badge/Role-Software_Engineer_(founding_engineer)-EC4899?style=flat-square)
 ![Duration](https://img.shields.io/badge/Aug_2022–Apr_2023-F59E0B?style=flat-square)
 ![Impact](https://img.shields.io/badge/ClappBot-+70%25_User_Engagement-10B981?style=flat-square)
 
@@ -19,12 +19,12 @@
 
 ## 📋 TL;DR
 
-> As **Founding Engineer**, I architected and shipped an AI-powered cloud infrastructure SaaS from zero to production — Nx monorepo frontend (Angular 15 + Next.js 13), DDD .NET backend, multi-tenant notification microservice, and **ClappBot** (Rasa AI chatbot) that drove **+70% user engagement**.
+> As the **founding engineer**, I architected and shipped an AI-powered cloud infrastructure SaaS from zero to production — Nx monorepo frontend (Angular 15 + Next.js 13), DDD .NET backend, multi-tenant notification microservice, and **ClappBot** (Rasa AI chatbot) that drove **+70% user engagement**.
 
 | | |
 |---|---|
 | **Company** | Sweya AI |
-| **Role** | Founding Engineer → Software Engineer |
+| **Role** | Software Engineer (founding engineer) |
 | **Period** | Aug 2022 – Apr 2023 |
 | **Domain** | Cloud Infrastructure · DevOps · SaaS |
 | **AI Feature** | ClappBot — Rasa AI deployment chatbot |
@@ -48,7 +48,7 @@ This eliminated the need to navigate complex UI dashboards for common deployment
 
 ---
 
-## 👨‍💼 My Role as Founding Engineer
+## 👨‍💼 My Role as the Founding Engineer
 
 - Defined the **technical architecture** and engineering standards from day zero
 - Architected and shipped the **Nx monorepo** frontend (Angular 15 + Next.js 13) with shared libraries
@@ -141,7 +141,7 @@ graph TB
 |--------|--------|
 | **User Engagement** | **+70%** following ClappBot AI chatbot launch |
 | **Platform Reach** | Served multiple enterprise cloud infrastructure clients |
-| **Role** | Founding Engineer — defined architecture & standards from day one |
+| **Role** | Software Engineer (founding engineer) — defined architecture & standards from day one |
 | **Environments** | Multi-environment pipelines (dev → staging → prod) with automated rollback |
 | **Platform** | Served multiple enterprise cloud infrastructure clients |
 

@@ -28,7 +28,7 @@
 📍  Location     Kuala Lumpur, Malaysia
 🏗️  Specialty    Distributed systems · DDD · CQRS · Clean Architecture · Enterprise SaaS
 🎓  Education    BSc Computer Science — AIUB (GPA 3.58/4.0)
-🏆  Recognition  "A Significant Contributor" — LEADS Corporation (Sep 2021)
+🏆  Recognition  "Significant Contribution Award" — LEADS Corporation (Sep 2021)
 📜  Certified    nopCommerce Certified Developer — 98% score (Feb 2022)
 🗣️  Languages    Bangla (Native or bilingual proficiency) · English (Full professional proficiency) · Hindi (Limited working proficiency)
 ```
@@ -53,13 +53,13 @@
 | **Zero-downtime releases** every 2-week sprint | BMW Financial Platform APIs |
 | **3+ .NET 8 microservices** built and owned | BMW Financial Platform APIs |
 | **+70% user engagement** via AI chatbot | Clappit (ClappBot) |
-| **100,000+ weekly visitors** served | Apex E-Commerce |
-| **10,000+ concurrent users** supported | Apex · Shwapno · Sailor |
+| **100,000+ weekly visitors** served | Apex · Shwapno E-Commerce |
+| **Up to 10,000 concurrent users** supported | Apex · Shwapno · Sailor |
 | **30–40% performance gain** migrating a 15+ year core-banking monolith to microservices | LEADS Corporation |
 | **Days → under 5 minutes** onboarding time | IPDC, Southeast Bank, Dhaka Bank eKYC |
 | **3 banking institutions** on one multi-tenant platform | VerifID |
 | **Zero-downtime** hospital asset tracking | MIRA |
-| **Awarded "A Significant Contributor"** | LEADS Corporation (2021) |
+| **Awarded the "Significant Contribution Award"** | LEADS Corporation (2021) |
 | **98% nopCommerce Developer Certification** | Brain Station 23 (2022) |
 | **GPA 3.58/4.0** — BSc Computer Science | AIUB (2020) |
 
@@ -173,7 +173,7 @@ Working across Ørsted's wind-farm operations applications. The main one is Pitw
 - Testing migrated features with **260 automated tests** and six functional browser checks, plus type checking, linting and production-build checks.
 - Reconciling daily turbine production counts across two data sources in **SQL Server** and an automated batched workflow. A full-year run found **2,368 mismatched turbine-days**; results are upserted into production statistics and shown in drill-down dashboards.
 - Investigating **production data incidents** to root cause. One was a historical production mismatch in the data warehouse, which needed a fleet-wide scan, a prevention plan and a team handover. The other was an outage that never closed: I fixed it and found four more affected turbines.
-- Moving **5 backend services** from Azure Application Insights to **AWS CloudWatch**: code changes and pull requests, log levels set through **Helm** on **Kubernetes**, Application Insights secrets removed from **AWS Secrets Manager**, and releases through CI/CD pipelines. The first services were verified in dev, test and preprod.
+- Moved **5 backend services** from Azure Application Insights to **AWS CloudWatch**: code changes and pull requests, log levels set through **Helm** on **Kubernetes**, Application Insights secrets removed from **AWS Secrets Manager**, and releases through CI/CD pipelines. All five were verified in dev, test and preprod.
 - Correcting the curtailment lost-time calculation in the **Azure Synapse** data warehouse and verifying it read-only against a wide range of production data.
 - Creating architecture documentation and visualization tools: **44 diagrams across 33 repositories** that show how the applications are structured and connected.
 - Using **AI-assisted engineering** workflows for analysis, implementation, testing and review against defined acceptance criteria. This includes reusable agent skills (pull-request creation, meeting notes to tickets) and **MCP servers** for Figma and an internal database.
@@ -377,10 +377,10 @@ graph TB
 
 ---
 
-### ☁️ Clappit — Cloud Infrastructure SaaS · Founding Engineer @ Sweya AI
+### ☁️ Clappit — Cloud Infrastructure SaaS · Software Engineer (founding engineer) @ Sweya AI
 **Aug 2022 – Apr 2023 · India · Remote**
 
-AI-powered cloud infrastructure SaaS enabling teams to manage, deploy, and monitor cloud resources through a unified interface. As **Founding Engineer**, I shaped the technical direction and delivered the platform end-to-end.
+AI-powered cloud infrastructure SaaS enabling teams to manage, deploy, and monitor cloud resources through a unified interface. As the **founding engineer**, I shaped the technical direction and delivered the platform end-to-end.
 
 **Key achievements:**
 - Built **ClappBot** — an AI-powered deployment chatbot (Rasa) that drove **+70% user engagement**
@@ -435,11 +435,11 @@ graph TB
 ### 🛒 High-Traffic E-Commerce Platforms · Associate Software Engineer @ Brain Station 23
 **Nov 2021 – Jul 2022 · Dhaka, Bangladesh**
 
-Engineered highly scalable enterprise e-commerce platforms for **Apex Footwear**, **Shwapno (ACI Logistics)**, and **Sailor Clothing** — top national retail brands. The platforms handle massive traffic surges during national sales events (up to **10,000+ concurrent users**) and reliably serve **100,000+ weekly visitors**.
+Engineered highly scalable enterprise e-commerce platforms for **Apex Footwear**, **Shwapno (ACI Logistics)**, and **Sailor Clothing** — top national retail brands. The platforms handle massive traffic surges during national sales events (**up to 10,000 concurrent users**) and reliably serve **100,000+ weekly visitors**.
 
 **Key achievements:**
 - Architected the core e-commerce engine using **.NET Core** and **nopCommerce**, extending the open-source framework with custom plugins and themes tailored to brand-specific workflows.
-- Handled massive promotional traffic spikes (**10K+ concurrent users**) by implementing **AWS Auto Scaling** (EC2, RDS) and **Redis caching** (session & product catalog).
+- Handled massive promotional traffic spikes (**up to 10,000 concurrent users**) by implementing **AWS Auto Scaling** (EC2, RDS) and **Redis caching** (session & product catalog).
 - Integrated third-party ecosystems including **Facebook Shop API** for social commerce and **Knawat API** for dropshipping product catalogs.
 - Achieved a **98% score** on the official nopCommerce Certified Developer exam.
 - Deployed via **Azure DevOps CI/CD** pipelines with zero-downtime rolling updates.
@@ -505,7 +505,7 @@ Modernized legacy banking systems and built digital-first financial products for
 - Built **90+ SPA pages** (Vue.js) and **100+ RESTful APIs** for internet banking & eKYC
 - Integrated **Google Vision AI** for OCR document extraction and biometric face matching
 - Reduced customer onboarding from days to **minutes** via instant account issuance
-- Awarded **"A Significant Contributor"** for delivering the next-gen Core Banking System
+- Awarded the **"Significant Contribution Award"** for delivering the next-gen Core Banking System
 
 ```mermaid
 graph TB
@@ -587,10 +587,10 @@ Research focused on **human pose estimation** — combining segmentation algorit
 |---|---------|------|--------|------|-----------|
 | 1 | [🌬️ **Pitwiz — Outage Management**](./projects/orsted-pitwiz.md) | Senior Software Engineer | Sep 2026 – Present | — | **260 automated tests** · 44 diagrams across 33 repos · React + TypeScript |
 | 2 | [🚗 **BMW Financial Platform APIs**](./projects/bmw-financial-apis.md) | Senior Software Engineer | Aug 2025 – Aug 2026 | — | Global automotive financial platform · .NET 8 + CQRS + DDD |
-| 3 | [🏥 **MIRA — Hospital Asset Tracking**](./projects/mira-hospital-asset-tracking.md) | Technical Lead | Jan 2025 – Jun 2025 | [![🔗](https://img.shields.io/badge/🔗-Live-10B981?style=flat-square)](https://sweya.ai/mira-indoor-asset-management/) | Zero-downtime rolling deployments · .NET 8 · Angular · OpenTelemetry |
+| 3 | [🏥 **MIRA — Hospital Asset Tracking**](./projects/mira-hospital-asset-tracking.md) | Technical Lead | Jan 2025 – Jun 2025 | [![🔗](https://img.shields.io/badge/🔗-Live-10B981?style=flat-square)](https://sweya.ai/products/mira) | Zero-downtime rolling deployments · .NET 8 · Angular · OpenTelemetry |
 | 4 | [💊 **GSK Expense Management**](./projects/gsk-expense-management.md) | Sr. SE → Tech Lead | Apr 2023 – Jan 2025 | — | Fully auditable · DDD · Casbin RBAC · SignalR |
 | 5 | [📦 **GSK Order Management**](./projects/gsk-order-management.md) | Sr. SE → Tech Lead | Apr 2023 – Jan 2025 | — | Kafka event-driven pipeline · CQRS · ArgoCD GitOps |
-| 6 | [☁️ **Clappit — Cloud Infrastructure SaaS**](./projects/clappit-cloud-saas.md) | Founding Engineer → Software Engineer | Aug 2022 – Apr 2023 | [![🔗](https://img.shields.io/badge/🔗-Live-10B981?style=flat-square)](https://sweya.ai/clappit/) | **+70% engagement** via ClappBot AI · Kubernetes · ArgoCD GitOps |
+| 6 | [☁️ **Clappit — Cloud Infrastructure SaaS**](./projects/clappit-cloud-saas.md) | Software Engineer (founding engineer) | Aug 2022 – Apr 2023 | [![🔗](https://img.shields.io/badge/🔗-Live-10B981?style=flat-square)](https://sweya.ai/products/clappit) | **+70% engagement** via ClappBot AI · Kubernetes · ArgoCD GitOps |
 
 ---
 
@@ -708,7 +708,7 @@ mindmap
 
 | Certification / Award | Issuer | Date | Score |
 |-----------------------|--------|------|-------|
-| 🏆 **"A Significant Contributor" Award** | LEADS Corporation | Sep 2021 | — |
+| 🏆 **"Significant Contribution Award"** | LEADS Corporation | Sep 2021 | — |
 | 📜 **nopCommerce Certified Developer** | nopCommerce | Feb 2022 | **98%** |
 | 🎓 **BSc Computer Science** | AIUB | 2020 | GPA 3.58/4.0 |
 

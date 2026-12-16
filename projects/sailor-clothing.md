@@ -19,7 +19,7 @@
 
 ## 📋 TL;DR
 
-> Comprehensive online clothing store built from scratch on nopCommerce + .NET Core + Angular with Knawat dropshipping integration, Facebook Shop API social commerce, custom fashion plugins (size guides, lookbooks, filters), and AWS Auto Scaling for **10,000+ concurrent users**.
+> Comprehensive online clothing store built from scratch on nopCommerce + .NET Core + Angular with Knawat dropshipping integration, Facebook Shop API social commerce, custom fashion plugins (size guides, lookbooks, filters), and AWS Auto Scaling for **up to 10,000 concurrent users**.
 
 | | |
 |---|---|
@@ -28,7 +28,7 @@
 | **Role** | Associate Software Engineer |
 | **Period** | Nov 2021 – Jul 2022 |
 | **Domain** | Fashion & Clothing E-Commerce |
-| **Concurrency** | 10,000+ concurrent users |
+| **Concurrency** | Up to 10,000 concurrent users |
 
 ---
 
@@ -63,7 +63,7 @@ graph TB
     subgraph Backend["⚙️ Backend — .NET Core"]
         F["🏪 nopCommerce Core\nProduct · Order · Cart"]
         G["👗 Custom Fashion Plugins\nSize Guide · Lookbooks · Filters"]
-        H["🌐 REST API Layer\n10K+ Concurrent"]
+        H["🌐 REST API Layer\nUp to 10K Concurrent"]
         F --> G --> H
     end
 

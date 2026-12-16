@@ -27,7 +27,7 @@
 | **Period** | Jan 2020 – Oct 2021 |
 | **Domain** | Core Banking · Digital Transformation |
 | **Clients** | Dhaka Bank PLC · IPDC Finance PLC · Southeast Bank PLC |
-| **Award** | 🏆 "A Significant Contributor" — LEADS Corporation (Sep 2021) |
+| **Award** | 🏆 "Significant Contribution Award" — LEADS Corporation (Sep 2021) |
 
 ---
 
@@ -59,7 +59,7 @@ BEFORE (Legacy System)                    AFTER (Modernized)
 - Implemented **RabbitMQ** for asynchronous verification event processing
 - Resolved critical security and performance bottlenecks in legacy **PL/SQL stored procedures** — reducing average API response time
 - Collaborated with multiple bank compliance and operations teams to validate workflows against Bangladesh Bank regulatory requirements
-- Awarded **"A Significant Contributor"** by LEADS Corporation for delivering the next-gen Core Banking System
+- Awarded the **"Significant Contribution Award"** by LEADS Corporation for delivering the next-gen Core Banking System
 
 ---
 
@@ -141,7 +141,7 @@ graph TB
 | **Pages Delivered** | **90+** SPA pages (Vue.js) |
 | **APIs Built** | **100+** RESTful backend APIs |
 | **Digital Transformation** | 3 banks fully digitized their customer onboarding process |
-| **Recognition** | 🏆 **"A Significant Contributor"** Award — LEADS Corporation (Sep 2021) |
+| **Recognition** | 🏆 **"Significant Contribution Award"** — LEADS Corporation (Sep 2021) |
 
 ---
 

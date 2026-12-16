@@ -30,7 +30,7 @@
 | **Period** | Nov 2021 – Jul 2022 |
 | **Domain** | Fashion & Footwear E-Commerce |
 | **Traffic** | 100,000+ weekly visitors |
-| **Concurrency** | 10,000+ concurrent users at peak |
+| **Concurrency** | Up to 10,000 concurrent users at peak |
 
 ---
 
@@ -67,7 +67,7 @@ graph TB
     subgraph Backend["⚙️ Backend — .NET Core + nopCommerce"]
         F["🏪 nopCommerce Core\nProduct · Cart · Order · Inventory"]
         G["🔌 Custom Plugins\nBusiness Logic & Integrations"]
-        H["🌐 RESTful API Layer\n10K+ Concurrent Users"]
+        H["🌐 RESTful API Layer\nUp to 10K Concurrent Users"]
         F --> G --> H
     end
 

@@ -19,7 +19,7 @@
 
 ## 📋 TL;DR
 
-> Full-featured e-commerce platform for **Shwapno** — one of Bangladesh's largest retail chains (ACI Logistics). Built on nopCommerce + .NET Core + Angular with AWS Auto Scaling and Redis caching to reliably handle **10,000+ concurrent users** during nationwide promotional events.
+> Full-featured e-commerce platform for **Shwapno** — one of Bangladesh's largest retail chains (ACI Logistics). Built on nopCommerce + .NET Core + Angular with AWS Auto Scaling and Redis caching to reliably handle **up to 10,000 concurrent users** during nationwide promotional events.
 
 | | |
 |---|---|
@@ -28,14 +28,14 @@
 | **Role** | Associate Software Engineer |
 | **Period** | Nov 2021 – Jul 2022 |
 | **Domain** | Grocery · Retail · FMCG E-Commerce |
-| **Concurrency** | 10,000+ concurrent users |
+| **Concurrency** | Up to 10,000 concurrent users |
 
 ---
 
 ## 🎯 Key Contributions
 
 - Developed and deployed custom **nopCommerce Plugins** for Shwapno's unique retail workflows — multi-category product management and promotional campaign support
-- Engineered scalable **RESTful APIs** capable of handling **10,000+ concurrent users**
+- Engineered scalable **RESTful APIs** capable of handling **up to 10,000 concurrent users**
 - Implemented **Redis caching** for product listings, session management, and cart data — significantly reducing SQL Server query load
 - Configured **AWS Auto Scaling** (EC2, RDS, S3) to dynamically handle traffic surges during promotional events and seasonal peaks
 - Managed deployments via **Azure DevOps CI/CD pipelines** with structured GitLab branching
@@ -104,7 +104,8 @@ graph TB
 
 | Metric | Result |
 |--------|--------|
-| **Concurrency** | Scaled to **10,000+ concurrent users** across Bangladesh |
+| **Weekly Traffic** | **100,000+ visitors** a week |
+| **Concurrency** | Scaled to **up to 10,000 concurrent users** across Bangladesh |
 | **Performance** | Redis caching improved page load for high-traffic product listings |
 | **Marketing Agility** | Campaign plugin enabled self-service promotions without engineering intervention |
 | **Reliability** | AWS Auto Scaling maintained performance during traffic spikes |
